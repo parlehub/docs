@@ -12,7 +12,7 @@ Send email invitations directly from the Members settings page. Invitees receive
 
 <Steps>
   <Step title="Open Members">
-    Navigate to **Members** in the sidebar. You'll see a list of all current org members and any pending invitations.
+    Navigate to **People** in the sidebar. You'll see a list of all current org members and any pending invitations.
   </Step>
   <Step title="Click Invite Member">
     Select **Invite Member** in the top-right corner of the Members page.
@@ -39,13 +39,13 @@ If your organization has configured SSO, members can sign in through your identi
 
 You can promote a member to org admin or demote an org admin to member at any time.
 
-Navigate to **Members** in the sidebar, click the member's name, then select a new role from the **Role** dropdown and save. Role changes take effect immediately — the member will see updated permissions on their next action within the workspace.
+Navigate to **People** in the sidebar, click the member's name, then select a new role from the **Role** dropdown and save. Role changes take effect immediately — the member will see updated permissions on their next action within the workspace.
 
 ## Removing a Member
 
 Removing a member revokes their access to the org and all projects instantly.
 
-Navigate to **Members** in the sidebar, click the member's name, then click **Remove from Org** and confirm. The member can no longer sign in to your Parlé workspace.
+Navigate to **People** in the sidebar, click the member's name, then click **Remove from Org** and confirm. The member can no longer sign in to your Parlé workspace.
 
 If SSO is configured with automatic deprovisioning, disabling the user's account in your IdP achieves the same result without a manual step in Parlé.
 
@@ -73,18 +73,29 @@ If you attempt to invite a member after reaching your plan's seat limit, Parlé 
 
 Org admins can set a **personal budget** for each member: how much that person may spend on their own conversations, outside any project. Spend inside a project counts against that project's caps instead, never against a personal budget.
 
-- Set the **organization default** in **Org settings → Budgets & alerts**, on the **Personal workspaces** card: enter a **Budget per person**, choose **Each month** or **Each week**, and select **Save changes**. It applies to every member who does not have a budget of their own.
-- Set **one person's budget** on the **Members** page: in the **Personal budget** column, select that person's figure (it reads **Default · …** until they have their own), enter the **Budget** and its period, and select **Save**. **Use organization default** in the same dialog puts them back on the default.
+- Set the **organization default** in **Org settings → Budgets & limits**, on the **Personal workspaces** card: enter a **Budget per person**, choose **Each month** or **Each week**, and select **Save changes**. It applies to every member who does not have a budget of their own.
+- Set **one person's budget** on the **People** page: in the **Personal budget** column, select that person's figure (it reads **Default · …** until they have their own), enter the **Budget** and its period, and select **Save**. **Use organization default** in the same dialog puts them back on the default.
 
 <Note>
 	Per-user limits are always in **US dollars**, whatever currency your projects
-	are capped or reported in. On the **Members** page a personal budget reads
+	are capped or reported in. On the **People** page a personal budget reads
 	with its code — for example `$25.00 USD / month` — so it is not mistaken for
 	your own currency. See [Currencies and Exchange
 	Rates](/cost/currencies#what-stays-in-us-dollars).
 </Note>
 
-A monthly budget resets on the 1st of the month and a weekly one on Monday, at 00:00 UTC. See [Org-Wide and Per-User AI Spending Caps](/admin/org-caps) for a full explanation of how spending layers interact.
+A monthly budget resets on the 1st of the month and a weekly one on Monday, at 00:00 UTC. A member sees their own budget and spend under **Personal › My settings › My budget**. See [Org-Wide and Per-User AI Spending Caps](/admin/org-caps) for a full explanation of how spending layers interact.
+
+### When a member asks for a higher personal budget
+
+A member stopped by their personal budget can select **Request a higher limit**: in the refusal in the chat, on the message that was not sent, or under **Personal › My settings › My budget**. They can add the amount they need and a reason, both optional. While the request is open they see that it is pending instead of the button.
+
+Org Admins answer it in **Waiting for you**, on the **Requests** tab (Business Admins do not). Enter the new amount, choose **For this month** (**For this week** for a weekly budget) or **Ongoing**, and select **Raise allowance**, or decline it with a reason.
+
+- **A raise for this period ends by itself** at the end of the month or week, with nobody acting. The member goes back to the budget they had before, or to the organization default.
+- **The member is told the outcome** in the app and by email, and **My budget** shows the raised amount and until when.
+- **On the People page** a temporary raise is marked, and an Org Admin can end it early.
+- A raise and its end are recorded in the [audit log](/security/audit-log).
 
 <Tip>
 	Use SSO with automatic deprovisioning to ensure offboarded staff lose access

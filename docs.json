@@ -38,6 +38,8 @@
             "pages": [
               "introduction",
               "quickstart",
+              "navigation",
+              "waiting-for-you",
               "plans-and-billing"
             ]
           },
@@ -46,6 +48,7 @@
             "pages": [
               "projects/overview",
               "projects/conversations",
+              "projects/clients-and-departments",
               "projects/shared-context",
               "projects/file-tools",
               "projects/file-search"

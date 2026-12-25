@@ -1,7 +1,7 @@
 ---
 title: "Project views: dashboard, work, timeline and review"
 sidebarTitle: "Project views"
-description: "Everything you see in a project's IQ Overview, Project IQ and Review tabs: the dashboard, tasks, decisions, deliverables, contract dates and documents, the timeline, suggestions waiting for review, disputed items and Project IQ explorer."
+description: "Everything you see in a project's Overview and Project IQ tabs: the dashboard, tasks, decisions, deliverables, contract dates and documents, the timeline, items waiting in To review, disputed items and Project IQ explorer."
 ---
 
 Project IQ brings work from outside Parlé, such as meetings, decisions, action items and files, into a graph that belongs to one project. This page is the tour of what that looks like **inside a project**: where each view lives, what is in it, and who can change it.
@@ -22,14 +22,14 @@ Project IQ brings work from outside Parlé, such as meetings, decisions, action 
     The project dashboard. The first tab, and the default, when your plan includes Project IQ and your organization has it switched on.
   </Card>
 
-<Card title="Work" icon="briefcase">
-	One row of views: **Meetings**, **Tasks**, **Decisions**,
+<Card title="Project IQ" icon="briefcase">
+	One row of views: **Meetings**, **To review**, **Tasks**, **Decisions**,
 	**Deliverables**, **Timeline**, **Contract** and **Contract documents**.
 </Card>
 
-<Card title="Review" icon="list-checks">
-	Suggestions waiting for a person to confirm or reject, plus anything
-	flagged as disputed. Shown to everyone on the project's member list.
+<Card title="Project IQ › To review" icon="list-checks">
+	What Parlé suggested and a person still has to confirm or reject, plus
+	anything flagged as disputed. Shown to everyone on the project's member list.
 </Card>
 
   <Card title="Project Setup › Project IQ" icon="network">
@@ -37,16 +37,17 @@ Project IQ brings work from outside Parlé, such as meetings, decisions, action 
   </Card>
 </CardGroup>
 
-The **Project IQ** tab sits between **Automations** and **Files**. Switch between its views with the second row at the top of the tab, or link straight to one: the address carries `?tab=work&section=…`. Old links to the former **Meetings** tab still land on **Work › Meetings**.
+The **Project IQ** tab sits between **Plan** and **Files**, and shows how many items are waiting in **To review**. Switch between its views with the second row at the top of the tab, or link straight to one: the address carries `?tab=work&section=…`. Old links to the former **Meetings** and **Review** tabs still land on **Project IQ › Meetings** and **Project IQ › To review**. Someone who is not on the project's member list and follows a link to **To review** gets **Meetings**.
 
 ## The project dashboard (Overview)
 
-The **IQ Overview** tab shows where the project stands against its contract on one screen. It is read only: nothing on it changes a record, and each card has a **View all** link that opens the view that owns the detail.
+The **Overview** tab shows where the project stands against its contract on one screen. It is read only: nothing on it changes a record, and each card has a **View all** link that opens the view that owns the detail.
 
 <Note>
-	The Overview appears only when your plan includes Project IQ **and** an Org Admin
-	has not switched Project IQ off. On any other project the tab is not
-	offered and the project opens on **Conversations**. Opening the project
+	The Overview works only when your plan includes Project IQ **and** an Org Admin
+	has not switched Project IQ off. Otherwise the project opens on
+	**Conversations**. While Project IQ is switched off, the **Overview** tab is
+	greyed, with a line beside the tabs saying why and who can switch it back on. Opening the project
 	always starts on its default tab; Parlé does not remember the last tab you used.
 </Note>
 
@@ -66,20 +67,20 @@ The **IQ Overview** tab shows where the project stands against its contract on o
   <Tab title="Needs attention">
     A **Needs attention** card appears only when something needs a look. Each line has an **Open** link to the place that handles it:
 
-    - **Suggestions waiting in Review** opens **Review**.
-    - **Deliverables overdue or just missed** opens **Work › Deliverables**.
+    - **Items to review** opens **Project IQ › To review**.
+    - **Deliverables overdue or just missed** opens **Project IQ › Deliverables**.
     - **A budget is at or over the warning level** opens **Project Setup › Budget**.
     - **Shared sources that stopped syncing** opens **Project Setup › Integrations**.
   </Tab>
   <Tab title="Timeline and deliverables">
     **Project timeline** draws the contract as one bar from its start to its end, with a **Today** marker, a diamond for each milestone and a dot for each deliverable's due date. A line above it reads like **Day 46 of 144 · 32% of the time gone · 29% of deliverables delivered**.
 
-    Without contract dates it says **No contract dates yet**, with a **Set contract dates** button that opens **Work › Contract**.
+    Without contract dates it says **No contract dates yet**, with a **Set contract dates** button that opens **Project IQ › Contract**.
 
     **Deliverables** lists each one with a mark that is always an icon and a word (**Delivered**, **Accepted**, **Rejected**, **Overdue 12 days**, **Missed 2 days ago**, **Due in 3 days**, **Planned**, **In progress**) and a **Work done** meter, such as **2 of 5 done** or **No work linked yet**.
 
     <Note>
-      The dashboard marks a deliverable **Overdue** only when it is more than 7 days past its due day. Within 7 days it reads **Missed … days ago**. **Work › Deliverables** marks **Overdue** from the first day past due, so the two can differ for the same deliverable.
+      The dashboard marks a deliverable **Overdue** only when it is more than 7 days past its due day. Within 7 days it reads **Missed … days ago**. **Project IQ › Deliverables** marks **Overdue** from the first day past due, so the two can differ for the same deliverable.
     </Note>
   </Tab>
   <Tab title="Meetings, conversations, files">
@@ -100,7 +101,7 @@ The **IQ Overview** tab shows where the project stands against its contract on o
 
 ## Tasks
 
-**Work › Tasks** lists every piece of work on the project in one place:
+**Project IQ › Tasks** lists every piece of work on the project in one place:
 
 - **Parlé tasks**, kept in Parlé.
 - **Action items** from meetings that nobody has turned into a task. The row reads **Action item**.
@@ -136,7 +137,7 @@ Each row shows a type badge, a status, the owner and due date when Parlé has th
 
 ### Action items and tasks
 
-Action items come from meetings: Parlé suggests them from a transcript, or a person adds them on the meeting's page. A suggestion waits in **Review** until someone confirms it. An action item that has been turned into a task is shown once, as the task, and reads **Tracked as a task** on the meeting page. While it is tracked, its status follows the task and cannot be changed on its own.
+Action items come from meetings: Parlé suggests them from a transcript, or a person adds them on the meeting's page. A suggestion waits in **To review** until someone confirms it. An action item that has been turned into a task is shown once, as the task, and reads **Tracked as a task** on the meeting page. While it is tracked, its status follows the task and cannot be changed on its own.
 
 If the person who owned an action item (or took a decision) was an outside contact whose record has since been removed from the graph, the item or decision reads **Removed person** instead of looking unassigned.
 
@@ -144,17 +145,17 @@ See [Meetings](/work-graph/meetings) for adding and editing decisions and action
 
 ## Decisions
 
-**Work › Decisions** is the project's **decision register**: decisions of record, newest first, 25 at a time.
+**Project IQ › Decisions** is the project's **decision register**: decisions of record, newest first, 25 at a time.
 
 Each row shows the statement, when it was decided, who decided it, and where it was said: a link to the meeting, or **Project chat message**. A chip opens the transcript at the moment it was said, or reads **Source no longer retained** if that transcript has gone.
 
 - **Confirmed** decisions are the current ones. A **Replaced** decision stays readable and links to what replaced it, and the replacement links back.
-- **Suggested** decisions are never listed here, so nothing unconfirmed reads as settled. Confirm them from **Review** instead.
+- **Suggested** decisions are never listed here, so nothing unconfirmed reads as settled. Confirm them from **To review** instead.
 - Filter by **Decided from** and **Decided to** dates, **Decided by**, **Meeting series** and **Status** (**Confirmed and replaced**, **Confirmed**, **Replaced**).
 
 <Steps>
   <Step title="Open the decision">
-    In **Work › Decisions**, find the confirmed decision that has been overtaken.
+    In **Project IQ › Decisions**, find the confirmed decision that has been overtaken.
   </Step>
   <Step title="Select Supersede">
     Anyone on the project's member list can do this on a project that is not archived.
@@ -168,7 +169,7 @@ There is no delete button in the register. To flag a decision as wrong, use [dis
 
 ## Deliverables
 
-**Work › Deliverables** is what the project **promised to hand over**, usually named in its statement of work (SOW): a report, a plan, a workshop. It sits beside **Tasks**, newest first, with a status filter (**All**, then each status).
+**Project IQ › Deliverables** is what the project **promised to hand over**, usually named in its statement of work (SOW): a report, a plan, a workshop. It sits beside **Tasks**, newest first, with a status filter (**All**, then each status).
 
 | Status | Meaning |
 | --- | --- |
@@ -187,13 +188,13 @@ Anyone on the project's member list, on a project that is not archived, can:
 
 - **Add deliverable**, on a plan that includes Project IQ. Give it a **Name**, an optional **Description** and an optional **Due date**.
 - **Edit**, **Change status** (**Accepted** and **Rejected** ask **who** decided and **on** which day) or **Delete**. Deleting only unlinks the work; the tasks stay.
-- **Add work** to a deliverable, or select **Deliverable** on a task's row in **Work › Tasks**. Each piece of work belongs to at most one deliverable.
+- **Add work** to a deliverable, or select **Deliverable** on a task's row in **Project IQ › Tasks**. Each piece of work belongs to at most one deliverable.
 
 Every change to a deliverable is written to the [contract history](#contract-dates-and-milestones).
 
 ## Contract dates and milestones
 
-**Work › Contract** holds the engagement's **Starts** and **Ends** dates and the **milestones** the contract names, such as a kick-off, a phase gate or a steering committee.
+**Project IQ › Contract** holds the engagement's **Starts** and **Ends** dates and the **milestones** the contract names, such as a kick-off, a phase gate or a steering committee.
 
 - **Set dates** (or **Edit dates**) takes a start and an end. The end cannot be before the start. Leave a date empty to clear it.
 - **Add milestone** takes a **Name** and a **Date**. Milestones list in date order. Mark one **reached** (**Mark reached**, or **Mark planned** to undo), **Edit** it or **Withdraw** it. A withdrawn milestone stays on the list, struck through, with a **Restore** button.
@@ -204,7 +205,7 @@ Anyone on the project's member list can change these on a project that is not ar
 
 ## Contract documents
 
-**Work › Contract documents** holds the project's **statement of work** and its **signed change requests**.
+**Project IQ › Contract documents** holds the project's **statement of work** and its **signed change requests**.
 
 <Tabs>
   <Tab title="Statement of work">
@@ -226,7 +227,7 @@ Each document shows its size, who added it and when, and where Parlé's reading 
 
 | Status | What it means and what to do |
 | --- | --- |
-| **Waiting to be read**, **Being read** | Parlé will read it shortly. Any suggestions appear in **Review** |
+| **Waiting to be read**, **Being read** | Parlé will read it shortly. Anything it suggests appears under **To review** in Project IQ |
 | **Read in part** | The document was long and Parlé read the first part |
 | **Nothing found** | Parlé found nothing to propose. Add items by hand under **Project IQ** |
 | **Suggestions off** | Your organization has switched document suggestions off. An Org Admin can switch them on in **Organization settings › Project IQ**, then you upload the document again |
@@ -243,7 +244,7 @@ Adding, replacing, downloading and removing documents never needs Project IQ pla
 
 ## Suggestions from your documents
 
-Parlé reads a statement of work once, in the background, billed to the project, and proposes what it states. **Nothing changes until a person confirms it.** Suggestions wait in **Review** under **Suggested from the statement of work**:
+Parlé reads a statement of work once, in the background, billed to the project, and proposes what it states. **Nothing changes until a person confirms it.** They wait in **Project IQ › To review** under **From the statement of work**:
 
 - **Deliverables**, each with a name, a description, a due date if the document gives one, and a confidence word.
 - **Contract dates**, the start and end dates, shown as a change from the date the project has now.
@@ -260,7 +261,7 @@ Signed change requests propose **amendments** under **Changes from signed change
 
 ## The timeline
 
-**Work › Timeline** is how you catch up on a project you are joining or returning to. It lists, grouped by week with the newest first:
+**Project IQ › Timeline** is how you catch up on a project you are joining or returning to. It lists, grouped by week with the newest first:
 
 - **Meetings**, each with how many decisions were recorded.
 - **Decisions** that were confirmed.
@@ -269,7 +270,7 @@ Signed change requests propose **amendments** under **Changes from signed change
 - **People** joining or leaving the project.
 - **Contract** events: the start, each milestone, the end, and a row each time one of them moved, with the old and new day.
 
-Choose a type with the filter (**Everything**, **Meetings**, **Decisions**, **Tasks done**, **Documents**, **People**, **Contract**) and select **Show earlier weeks** to go further back. Each event opens its source: the meeting, the decision in the register, the task row, the project's files, the **Members** view, or **Work › Contract**.
+Choose a type with the filter (**Everything**, **Meetings**, **Decisions**, **Tasks done**, **Documents**, **People**, **Contract**) and select **Show earlier weeks** to go further back. Each event opens its source: the meeting, the decision in the register, the task row, the project's files, the **Members** view, or **Project IQ › Contract**.
 
 <Note>
   **"Since you were last here."** When you return to a project's timeline, a line marks where events you have not yet seen begin. A first visit has no line. The marker is **your own** setting, kept in your preferences for the 15 projects whose timelines you opened most recently. You do not manage it, and nobody else sees it.
@@ -283,9 +284,9 @@ Things to know:
 - An archived project still shows its history, with a read-only note.
 - The same answer comes from agents: asking "what has happened since I left?" in a conversation reads the same data. See [Agents and Project IQ](/work-graph/agents).
 
-## Review
+## To review
 
-The **Review** tab collects what Parlé **inferred** and needs a person to confirm. It is shown to everyone on the project's member list, with a count of what is waiting. Nothing in it counts as fact until someone confirms it.
+**Project IQ › To review** collects what Parlé **inferred** and needs a person to confirm. It is shown to everyone on the project's member list, with a count of what is waiting on the view and on the **Project IQ** tab. The same items also appear, with your other waiting items, on [Waiting for you](/waiting-for-you). Nothing in it counts as fact until someone confirms it.
 
 <Steps>
   <Step title="Choose what to look at">
@@ -313,7 +314,7 @@ What disputed means:
 - People who could already see the item **still can**, marked **Disputed**, and a **Disputed** filter appears on the explorer pages.
 - You can **Withdraw my flag** on one you raised.
 
-At the bottom of **Review**, the **Disputed** list shows flagged items from this project for whoever may forget them (on a project's items, its Project Admin). For each, a reviewer chooses:
+At the bottom of **To review**, the **Disputed** list shows flagged items from this project for whoever may forget them (on a project's items, its Project Admin). For each, a reviewer chooses:
 
 - **Clear**, which puts the item back in front of agents at once.
 - **Forget…**, which removes Parlé's record of the item, after a preview and a typed confirmation.
@@ -340,12 +341,22 @@ The **plan** and the **organization switch** are separate. A plan that does not 
 
 | View | Plan lacks Project IQ | Org Admin switched it off |
 | --- | --- | --- |
-| **IQ Overview** | Not offered; project opens on **Conversations** | Not offered |
+| **Overview** | Not offered; project opens on **Conversations** | Greyed, with a line saying why and who can switch Project IQ back on |
 | **Timeline** | Explains that Project IQ is not in the plan, with an upgrade prompt | Explains it is switched off |
-| **Tasks**, **Decisions**, **Deliverables**, **Contract**, **Meetings** | Everything already there stays readable and editable; **Add task**, **Add deliverable**, adding a first date or milestone, and adding meetings are hidden | Records stay readable |
+| **Tasks**, **Decisions**, **Deliverables**, **Contract**, **Meetings** | Everything already there stays readable and editable; **Add task**, **Add deliverable**, adding a first date or milestone, and adding meetings are hidden | Tasks, decisions, action items, deliverables, milestones and contract changes that a person added or confirmed stay in their lists and can still be changed, without the meeting, file, email or Teams channel they came from. Meetings imported from Microsoft 365 are hidden; meetings people added stay. See [below](#what-stays-when-project-iq-is-switched-off) |
 | **Contract documents** | Files are stored, listed, downloadable and removable, but not read | Same, with **Suggestions off** or **Project IQ off** shown |
-| **Review** | Read, reject, restore, and confirm or edit decisions and actions still work | Same |
+| **To review** | Read, reject, restore, and confirm or edit decisions and actions still work | Only items with no meeting, file, email or channel behind them are shown; suggestions linked to one are hidden until Project IQ is back on |
 | **Project IQ** explorer | Still works, including forgetting | Says the graph is off; bindings and members still list |
+
+### What stays when Project IQ is switched off
+
+Switching **Project IQ data collection** off no longer makes confirmed work disappear:
+
+- **What people added or confirmed stays.** Tasks, decisions, action items, deliverables, milestones, task links and contract changes stay on the project and can still be changed. Their meeting, file, email or Teams channel is not shown: there is no source link, and a meeting attendee named as owner or decider reads **Meeting attendee (hidden)**.
+- **Suggestions nobody confirmed are hidden.** **To review** and its count show only items with no source.
+- **Paused as before:** meetings imported from Microsoft 365, their transcripts and notes, the timeline, briefs and the agents' Project IQ tools.
+- **Who sees a kept record:** only someone who could see its source if collection were switched on now. If Microsoft 365 is switched off as well, its records stay hidden. An organization that never switched collection on has nothing linked to keep.
+- **Nothing is deleted by the switch.** Forgetting, retention, exclusions and deleting a source still remove records as before. Switching collection back on shows what was hidden.
 
 An **archived** project shows its views read-only: you can read and download, but not add or change.
 
@@ -353,8 +364,8 @@ An **archived** project shows its views read-only: you can read and download, bu
 
 | Symptom | Likely cause | Fix |
 | --- | --- | --- |
-| No **IQ Overview** tab | The plan does not include Project IQ, or an Org Admin switched it off | Ask an Org Admin; see [Project IQ data controls](/admin/work-graph-data-controls) |
-| No **Review** tab | You are not on the project's member list | Ask a Project Admin to add you |
+| No **Overview** tab, or it is greyed | The plan does not include Project IQ, or an Org Admin switched it off | Ask an Org Admin; see [Project IQ data controls](/admin/work-graph-data-controls) |
+| No **To review** view in **Project IQ** | You are not on the project's member list | Ask a Project Admin to add you |
 | No **Add task** or **Add deliverable** button | You are not on the project's member list, the project is archived, the plan lacks Project IQ, or (tasks only) the project keeps its tasks in Planner or Jira | Check each in turn |
 | A document says **Suggestions off** | Document suggestions are switched off for your organization | An Org Admin switches them on in **Organization settings › Project IQ**, then upload the document again |
 | A task says **Gone from Jira** or **Gone from Planner** | Parlé read the plan or project and the task was not there | Check it in the tool; relink it if it was moved |

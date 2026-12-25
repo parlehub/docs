@@ -29,7 +29,7 @@ Complete these steps after your org is created to get your firm fully operationa
 		[Organization logo](#organization-logo) for the accepted formats and limits.
 	</Step>
 	<Step title="Connect Model Providers">
-		Navigate to **Org settings → Models** and add the AI providers your firm
+		Navigate to **Org settings → Agents & models** and add the AI providers your firm
 		will use (for example, OpenAI, Anthropic, or Azure AI Foundry). Provider
 		credentials are stored at the org level and made available to all projects.
 		See the [Connecting Providers](/models/connecting-providers) guide for
@@ -39,13 +39,13 @@ Complete these steps after your org is created to get your firm fully operationa
 		If a provider bills you in GBP, EUR or CAD, set its **Quote currency** when
 		you connect it — on each Azure AI Foundry deployment, or on the Google
 		Gemini card — before you enter any rates. Then choose the currency your
-		reports read in under **Org settings → Budgets & alerts → Reporting
+		reports read in under **Org settings → Budgets & limits → Reporting
 		currency**. Each project's caps get their own budget currency when you
 		create it. Everything defaults to USD. See [Currencies and Exchange
 		Rates](/cost/currencies).
 	</Step>
 	<Step title="Invite Your Team">
-		Navigate to **Members** in the sidebar and send email invitations to your
+		Navigate to **People** in the sidebar and send email invitations to your
 		colleagues. Assign each person a role — org admin or member — at invite
 		time. Invitees must accept the email invite before they can access the
 		workspace.
@@ -57,14 +57,14 @@ Complete these steps after your org is created to get your firm fully operationa
 		Parlé password.
 	</Step>
 	<Step title="Connect Native Storage (Optional — Business Plan and Above)">
-		Go to **Org settings → Files & search → File storage** to choose which
+		Go to **Org settings → Knowledge & files → File storage** to choose which
 		storage your projects can use. Parlé Cloud Storage needs no setup; you can
 		also connect your firm's own SharePoint library or Google Shared Drive so
 		project files stay in your own infrastructure. Connecting your own storage
 		is available on the Business plan and above.
 	</Step>
 	<Step title="Set Org-Wide Spending Caps">
-		Navigate to **Org settings → Budgets & alerts** and, on the **Monthly spend
+		Navigate to **Org settings → Budgets & limits** and, on the **Monthly spend
 		cap** card, enter a **Cap (USD / month)** — a monthly US-dollar ceiling on
 		total model spend for the entire org — then select **Save cap**. This acts
 		as an outer backstop above all individual project caps and personal budgets.
@@ -87,18 +87,24 @@ Parlé checks the image itself rather than trusting the file name, then stores a
 
 ## Where things live in Org settings
 
-**Org settings** (in the sidebar, for org admins) has six tabs:
+**Org settings** is in the sidebar under **Organization**. It uses the same families, names and order as a project's **Project Setup**, and has ten tabs:
 
-| Tab                    | What is on it                                                                                                                                                                                       |
-| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Organization**       | **Organization profile** (name and logo), **Time zone**, **Organization instructions**, **Single sign-on**, **CLI sessions**, and your plan: **Current plan**, **Your plan includes** and **Seats** |
-| **Models**             | How you source model access, your provider keys, **Model policy**, **Auto**, **Prompt caching** and **Research Tasks: AI models hosted outside Microsoft Azure**                                    |
-| **Budgets & alerts**   | **Credit wallet**, **Monthly spend cap**, **Per-message spending limit**, **Personal workspaces**, **Budget alerts** and **Reporting currency**                                                     |
-| **Files & search**     | **File storage** (Parlé Cloud Storage, SharePoint, Google Drive) and **Semantic file search**                                                                                                       |
-| **Knowledge & skills** | **Organization knowledge**, **Deck template** and **Skills**                                                                                                                                        |
-| **Integrations**       | **Chat apps** (Microsoft Teams) and **Tools** (the integrations gallery)                                                                                                                            |
+| Tab                       | What is on it                                                                                                                                                         |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Organization**          | **Organization profile** (name and logo), **Time zone**, **AI value** rates, **Single sign-on**, **CLI sessions**, the data-handling switches, and your plan: **Current plan**, **Your plan includes** and **Seats** |
+| **People**                | The way to the **People** page, and your organization's project roles                                                                                               |
+| **Agents & models**       | Your default model, how you source model access, your provider keys, **Model policy**, **Auto**, **Prompt caching** and the research task models                    |
+| **Knowledge & files**     | **Organization instructions**, **Organization knowledge**, **Skills**, **File storage** (Parlé Cloud Storage, SharePoint, Google Drive), **Semantic file search**, and the brand kit with its **Deck template** |
+| **Budgets & limits**      | **Credit wallet**, **Monthly spend cap**, **Per-message spending limit**, personal budgets, automation limits, **Budget alerts** and **Reporting currency**             |
+| **Integrations**          | **Chat apps** (Microsoft Teams) and **Tools** (the integrations gallery)                                                                                              |
+| **Project IQ**            | What Project IQ collects, how long it keeps it, exclusions, and deleting what came from a source. See [Project IQ data controls](/admin/work-graph-data-controls)     |
+| **Clients & departments** | Whether projects are grouped by client, by department or both. See [Clients and departments](/projects/clients-and-departments)                                     |
+| **Project templates**     | Your organization's own project templates and their categories                                                                                                        |
+| **Records & export**      | The [audit log](/security/audit-log) and the [data export](/admin/data-export)                                                                                        |
 
-Members are managed on their own **Members** page, and platform usage this month is on the **Usage** page.
+Every tab is listed whatever your plan. A card your plan or role does not include says why it is locked. A Business Admin sees **Org settings** with only the cards they can change. Old links to a tab's former name, such as a bookmark of the **Models** or **Audit log** tab, still open the right card.
+
+Members are managed on their own **People** page, and usage and AI value are on the **Usage & value** page. See [Finding your way around Parlé](/navigation).
 
 ## Related guides
 
@@ -135,11 +141,11 @@ Members are managed on their own **Members** page, and platform usage this month
 	<Card title="Audit Log" icon="scroll" href="/security/audit-log">
 		Read, filter and export what Parlé records in your audit log — membership,
 		settings, budget and provider changes among them — in **Org settings →
-		Audit log**. Available on the Business plan and above.
+		Records & export**. Available on the Business plan and above.
 	</Card>
 	<Card title="Data Export" icon="file-zipper" href="/admin/data-export">
 		Download a copy of your organization's projects, conversations, artifacts
-		and Parlé-hosted files as one zip from **Org settings → Data export**.
+		and Parlé-hosted files as one zip from **Org settings → Records & export**.
 		Available on the Business plan and above.
 	</Card>
 	<Card
@@ -153,6 +159,6 @@ Members are managed on their own **Members** page, and platform usage this month
 </CardGroup>
 
 <Note>
-	Only org admins can access **Org settings**. The first user to create the
+	Only Org Admins and Business Admins can open **Org settings**, and a Business Admin sees only the cards they can change. The first user to create the
 	organization is automatically assigned the org admin role.
 </Note>
