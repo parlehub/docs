@@ -30,6 +30,30 @@ Conversations in Parlé are not private chat windows — they are shared, persis
 	</Step>
 </Steps>
 
+## Attaching a file
+
+To give the assistant a file from your computer, select the attach button (the paperclip, bottom-left of the message box) or drop the file anywhere on the message box. A line under the box says what is being saved while it uploads. A chip for the file then goes into your message, exactly as picking a file with `@` would.
+
+- **In a project conversation** the file is saved to the project's **Files**, in the **Chat uploads** folder. It is an ordinary project upload: the same access rules, size limit (25 MB, or less if your plan sets a lower one), storage limits and audit entry as uploading from the **Files** tab, and it is indexed for search the same way.
+- **In a personal chat** the file is saved to **My files › Chat uploads**, your own file store. This needs **My files** switched on: without it the button is greyed, and selecting it or dropping a file says so, with a **Set up My files** link to **Personal › My settings › My connections**. If your organization's plan does not include personal files, it says that instead and to ask an Org Admin. The assistant can then read your own My files in that chat, read-only: it cannot write, move or delete anything there.
+- **An attachment never replaces a file.** If the name is taken, the new file is saved as `image (1).png`, then `image (2).png`, and the chip points at the name it was saved under.
+
+### When the file is already there
+
+Before uploading, Parlé checks whether the project (or, in a personal chat, your own My files) already holds a file with the same content, under any name. If it does, you see, for example: _"This file looks like q3.pdf (in Files › Reports). Upload it anyway, or use q3.pdf?"_
+
+- **Use** stores nothing new and puts the existing file's chip in your message.
+- **Upload anyway** saves a new copy. Nothing is replaced.
+- **Cancel** uploads nothing from that batch.
+
+The same check runs when you upload on a project's **Files** tab: **Use** opens the existing file, and a new file with a taken name is saved under a numbered name instead of replacing the old one.
+
+Only files you can already open are offered. To compare, your browser sends a fingerprint of each file's content (a SHA-256 hash), never its name or its contents. The check does not cover files on SharePoint, Google Drive or your organization's own storage, project files Parlé stored before the check was introduced in December 2026 (until they are written again; in My files, older files are checked too), or files restored from the recycle bin. If the check cannot run, the upload goes ahead as normal.
+
+### If an attachment is refused
+
+Every refusal is shown under the message box with its cause and what to do: the file is too large or empty, no storage is set up, a plan limit was reached (with the plan that allows more, or whom to ask), you do not have permission, your session ended, or there is no free name left. Nothing is dropped without a message.
+
 ## Real-time collaboration
 
 Parlé shows you exactly what your teammates are doing in a conversation at any moment, so you never send a duplicate message or interrupt a reply that is already in flight.
@@ -63,7 +87,7 @@ Each branch is its own conversation for the model: it only sees that branch's hi
 
 ## Promoting a personal chat
 
-If you started exploring an idea in a personal (private) chat and it has turned into something worth sharing with the engagement team, you can promote that conversation into a project thread without copy-pasting.
+Your personal chats are under **Personal** in the sidebar, on the **Chats** tab. If you started exploring an idea in a personal (private) chat and it has turned into something worth sharing with the engagement team, you can promote that conversation into a project thread without copy-pasting.
 
 Open the personal conversation, click the **⋯** menu in the top-right corner, and select **Promote to Project**. Choose the destination project and confirm. The full conversation history — including the AI's responses — moves into the project and becomes visible to all members immediately.
 

@@ -25,7 +25,7 @@ Every AI send in Parlé is checked before it is executed: the org-wide cap alway
 	**The org-wide cap and personal caps are always in US dollars**, even if your
 	projects are capped and reported in another currency. The org-wide cap field
 	is labelled **Cap (USD / month)**, personal budgets read with the code on the
-	**Members** page (for example `$25.00 USD / month`), and the notice a blocked
+	**People** page (for example `$25.00 USD / month`), and the notice a blocked
 	member sees spells it out too — _"Organization monthly spend cap of \$10.00
 	USD would be exceeded."_ or _"Personal budget of \$100.00 USD for this period
 	would be exceeded."_ — so the ceiling is not mistaken for your own currency.
@@ -36,8 +36,8 @@ Every AI send in Parlé is checked before it is executed: the org-wide cap alway
 ## Setting the Org-Wide Cap
 
 <Steps>
-	<Step title="Open the Budgets & alerts tab">
-		Select **Org settings** in the sidebar and open the **Budgets & alerts**
+	<Step title="Open the Budgets & limits tab">
+		Select **Org settings** in the sidebar and open the **Budgets & limits**
 		tab. The **Monthly spend cap** card is near the top, just below the **Credit
 		wallet**.
 	</Step>
@@ -59,8 +59,8 @@ Every AI send in Parlé is checked before it is executed: the org-wide cap alway
 
 A personal budget is how much one person may spend on their own conversations, outside any project. There are two places to set it:
 
-- **The organization default** — go to **Org settings → Budgets & alerts** and find the **Personal workspaces** card. Enter an amount in **Budget per person**, choose **Each month** or **Each week**, and select **Save changes**. This applies to everyone who does not have a budget of their own. The same card holds **Allow personal conversations**: turn it off and members can only work inside projects.
-- **One person's budget** — select **Members** in the sidebar and, in the **Personal budget** column, select that person's figure (it reads **Default · …** until they have their own). Enter the **Budget**, choose the period, and select **Save**. To put someone back on the default, open the same dialog and select **Use organization default**.
+- **The organization default** — go to **Org settings → Budgets & limits** and find the **Personal workspaces** card. Enter an amount in **Budget per person**, choose **Each month** or **Each week**, and select **Save changes**. This applies to everyone who does not have a budget of their own. The same card holds **Allow personal conversations**: turn it off and members can only work inside projects.
+- **One person's budget** — select **People** in the sidebar and, in the **Personal budget** column, select that person's figure (it reads **Default · …** until they have their own). Enter the **Budget**, choose the period, and select **Save**. To put someone back on the default, open the same dialog and select **Use organization default**.
 
 A monthly budget resets on the 1st of the month and a weekly one on Monday, at 00:00 UTC.
 
@@ -79,10 +79,13 @@ When a send would exceed an active cap, Parlé blocks the request before it reac
 <Accordion title="Personal cap blocked">
 	The member has used their personal budget for the period, so they cannot send
 	in a personal conversation until it resets. Their project work is unaffected.
-	Only an org admin can raise it: select **Members** in the sidebar, select the
+	They can select **Request a higher limit** to ask the Org Admins for more, for
+	this period or ongoing. See [When a member asks for a higher personal
+	budget](/admin/managing-members#when-a-member-asks-for-a-higher-personal-budget).
+	Only an org admin can raise it: select **People** in the sidebar, select the
 	figure in that person's **Personal budget** column, and enter a higher
 	**Budget** — or raise the default for everyone in **Org settings → Budgets &
-	alerts**, on the **Personal workspaces** card.
+	limits**, on the **Personal workspaces** card.
 </Accordion>
 
 <Accordion title="Per-message spending limit">
@@ -90,14 +93,14 @@ When a send would exceed an active cap, Parlé blocks the request before it reac
 	limit](/models/model-policy#per-message-spending-limit) allows. This is not a
 	budget problem, and the notice says so. Compact the conversation or start a
 	new one; for a project limit, select **Request a higher limit**. The
-	organization-wide limit is on **Org settings → Budgets & alerts**, on the
+	organization-wide limit is on **Org settings → Budgets & limits**, on the
 	**Per-message spending limit** card.
 </Accordion>
 
 <Accordion title="Org-wide cap blocked">
 	The entire organization has reached its monthly AI spending ceiling. All sends
 	from all members are blocked until an org admin raises the cap or the month
-	resets. Go to **Org settings → Budgets & alerts** and raise the **Cap (USD /
+	resets. Go to **Org settings → Budgets & limits** and raise the **Cap (USD /
 	month)** on the **Monthly spend cap** card. If the cap is already at your
 	plan's ceiling, it can only be raised by upgrading the plan.
 </Accordion>

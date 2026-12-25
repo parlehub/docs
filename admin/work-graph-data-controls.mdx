@@ -28,7 +28,7 @@ Go to **Org settings → Project IQ**. The **Project IQ data collection** card h
 
 | Switch | What it controls |
 | --- | --- |
-| **Project IQ data collection** | The master switch. Off hides everything Project IQ holds and stops every source syncing. |
+| **Project IQ data collection** | The master switch. Off hides what Project IQ collected and stops every source syncing. Work people added or confirmed stays on its project. |
 | **Microsoft 365** | Everything Parlé collects from your Microsoft 365 account. |
 | **Calendar and meetings** | Meetings and who is in them. |
 | **Transcripts** | What was said in meetings. Off by default. |
@@ -43,9 +43,10 @@ A source or group works only while the switches above it are on. For example, tr
 
 When you change a switch, Parlé tells you what it will do before you confirm. For the master switch, the dialog reads, for example:
 
-> Turning Project IQ data collection off hides about 120 items and stops syncing. It also stops suggestions, the brief, the timeline and the assistant's Project IQ tools, and hides items imported from your connected sources, including meetings imported from them and their transcripts and notes, on the Meetings pages too. Meetings people added themselves, and the transcripts and notes they uploaded, stay available to the project. Nothing is deleted, and turning it back on shows what it hid again, including the imported meetings.
+> Turning Project IQ data collection off hides about 120 items and stops syncing. It also stops new items to review, the brief, the timeline and the assistant’s Project IQ tools, and hides items imported from your connected sources, including meetings imported from them and their transcripts and notes, on the Meetings pages too. Meetings people added themselves, and the transcripts and notes they uploaded, stay available to the project. Tasks, decisions, action items, deliverables and milestones that people added or confirmed stay in their projects and can still be changed, without their meeting, file, email or channel; items to review linked to them are hidden. Nothing is deleted, and turning it back on shows what it hid again, including the imported meetings.
 
 - **Switching off hides and stops. It never deletes.** Syncing, summaries, search indexing, meeting suggestions and transcript fetches stop. Queued work waits instead of failing. Switching back on shows what was hidden, and nothing is lost.
+- **Work people confirmed stays.** Tasks, decisions, action items, deliverables, milestones, task links and contract changes that a person added or confirmed stay on their project and can still be changed while collection is off. Their meeting, file, email or Teams channel is not shown, and a meeting attendee named as owner or decider reads **Meeting attendee (hidden)**. A kept record is shown only to someone who could see its source were collection on now, so switching Microsoft 365 off as well keeps its records hidden. Suggestions nobody confirmed stay hidden. See [Project views](/work-graph/project-views#what-stays-when-project-iq-is-switched-off).
 - **Meetings people added themselves stay.** A meeting someone created in Parlé, and the transcripts and notes they uploaded to it, are the project's own records, so the master switch does not hide them. Meetings imported from Microsoft 365 are hidden, with their transcripts and notes.
 - **Transcripts off** hides transcripts Parlé already holds from agents, hides summaries and unconfirmed suggestions made from them, and stops fetching new ones. Meetings and their transcripts, fetched or uploaded, stay on the Meetings pages. Decisions and action items a person confirmed are never hidden.
 - **Switching on needs the plan.** Switching off, retention, exclusions, deleting and forgetting never do.
@@ -168,7 +169,7 @@ Every forget starts with a preview that shows counts only, then a typed confirma
 
 - **A project's Project IQ tab.** In the project's setup area, the **Project IQ** tab lists what Project IQ holds for the project, with **Forget this** on each row you may forget. An Org Admin or Business Admin who is not a Project Admin sees an explanation and **Add yourself as Project Admin**, which is recorded in the audit log and tells the project's admins.
 - **Clients and departments.** A Business Admin or Org Admin sees a **Project IQ** tab on a client or department page.
-- **The Disputed list.** Reviewers clear a flag or forget the item from **Disputed**.
+- **The Disputed list.** Reviewers clear a flag or forget the item from the **Disputes** tab of **Waiting for you**, or, for a project's items, at the bottom of its **Project IQ › To review** view.
 - **What Parlé knows about me.** Each person can forget their own items. See [What Parlé knows about me](/work-graph/my-data).
 
 ### Forgotten items are not re-imported

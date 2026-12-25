@@ -45,7 +45,7 @@ Notion offers all three credential scopes. See [Choosing who the credential belo
 	<Step title="Approve access at Notion">
 		For **Organization** scope, the Org Admin is sent to Notion to approve
 		access, and returns to a **Connected** card. For **Project** scope, each
-		project's Project Admin does this from that project's **Tools** tab. For
+		project's Project Admin does this from that project's **Project Setup › Integrations** view. For
 		**User** scope, each member does this from their own [My
 		Integrations](/tools/my-integrations) page.
 	</Step>
@@ -55,7 +55,7 @@ The rest follows the same connect flow as any OAuth 2.0 integration. See [Part 2
 
 ## Enabling it on a project
 
-Connecting Notion at Organization or Project scope makes it _available_; a Project Admin still has to switch it on for each project from the **Tools** tab (see [Part 3](/tools/integrations#part-3-enable-an-integration-on-a-project)). For a **Project**-scoped connection, switching it on shows the project as **not connected** until that project's own account is connected. For a **User**-scoped connection, the tool appears in the conversation as soon as the integration is enabled and **any** member has connected. A member who hasn't connected yet gets a plain-language prompt to do so from My Integrations.
+Connecting Notion at Organization or Project scope makes it _available_; a Project Admin still has to switch it on for each project from **Project Setup › Integrations** (see [Part 3](/tools/integrations#part-3-enable-an-integration-on-a-project)). For a **Project**-scoped connection, switching it on shows the project as **not connected** until that project's own account is connected. For a **User**-scoped connection, the tool appears in the conversation as soon as the integration is enabled and **any** member has connected. A member who hasn't connected yet gets a plain-language prompt to do so from My Integrations.
 
 ## Reconnecting and access renewal
 
@@ -67,7 +67,7 @@ Parlé connects to Notion by registering itself as an application with Notion th
 | ---------------- | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
 | **Organization** | **Reconnect required** on the integration card                                                  | An Org Admin selects **Disconnect**, then **Connect**. This creates a fresh registration.                             |
 | **User**         | **Reconnect required** in your [My Integrations](/tools/my-integrations); Reconnect fails again | Ask an Org Admin to remove the Notion integration and add it again from the gallery, then connect your account again. |
-| **Project**      | **Reconnect required** on the project's **Tools** tab; Reconnect fails again                    | Ask an Org Admin to remove the Notion integration and add it again from the gallery, then reconnect the project.      |
+| **Project**      | **Reconnect required** on the project's **Project Setup › Integrations** view; Reconnect fails again                    | Ask an Org Admin to remove the Notion integration and add it again from the gallery, then reconnect the project.      |
 
 <Note>
 	For User and Project scope this is a heavy fix: removing and re-adding the

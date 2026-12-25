@@ -116,7 +116,7 @@ Every monthly plan you can buy today starts with a **7-day free trial** — ther
 
 ## Understanding model spend
 
-Model spend is the cost of the AI API calls that Parlé routes through your connected provider keys. When you send a message in a project conversation, Parlé calls the model on your behalf using the API key you supplied in **Org settings → Models**, records the token counts and cost against the project's budget, and passes the charge on to your provider account.
+Model spend is the cost of the AI API calls that Parlé routes through your connected provider keys. When you send a message in a project conversation, Parlé calls the model on your behalf using the API key you supplied in **Org settings → Agents & models**, records the token counts and cost against the project's budget, and passes the charge on to your provider account.
 
 **Team plan:** Your entire organization shares a \$10/mo model spend cap across all projects and seats. Once that cap is reached, new messages are blocked until the following month. This is intentionally enough to run a meaningful pilot on one or two engagements.
 
@@ -149,6 +149,7 @@ If your organization moves to a plan with fewer features, or goes over a limit o
 - **Losing model policy never loosens a rule.** Your model rules and per-message spending limits keep applying. You can remove them, but not add new ones or raise a limit. See [Model Policy](/models/model-policy#if-your-plan-changes).
 - **Losing Integrations stops adding and using them, not what you already connected.** You cannot connect a new integration or count on the agent calling one it already had, but every integration you configured stays visible, and anyone who connected their own account can still view and disconnect it. See [Choosing who the credential belongs to](/tools/integration-scopes#if-your-plan-changes).
 - **Losing Meetings (Project IQ) stops new use, never your data.** Parlé stops adding meetings and content, summarizing, and answering agents from Project IQ. Everything already kept stays and stays readable, you can still export it, forget it and switch it off, and each person can still see and forget what Parlé holds about them. See [Project IQ data controls](/admin/work-graph-data-controls#switch-collection-on-or-off).
+- **Losing the audit log view keeps what was recorded while you had it readable.** Parlé keeps recording on every plan. Org Admins can still read and export the entries recorded while the organization had the audit log view; newer entries show again after an upgrade. See [After a downgrade](/security/audit-log#after-a-downgrade).
 
 <Note>
 	If your organization was on the previous Free plan, you have a grace period to
