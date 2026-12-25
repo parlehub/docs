@@ -22,9 +22,9 @@ You can switch on either, both, or neither, and each has its own amount. Neither
 	admin can change the budget."_
 </Warning>
 
-## The Budget tab
+## The Budgets & limits tab
 
-The **Budget** tab on a project shows what the project has actually spent — computed from real token usage, not an estimate.
+The **Budgets & limits** tab on a project shows what the project has actually spent — computed from real token usage, not an estimate.
 
 - **Budget & spend** — one card per cap, showing `spent of cap used`, a progress bar, the percentage used and the amount remaining, all in the budget currency. The header reads **Limits in GBP** (or whichever currency the project uses). A cap that is switched off reads **No monthly cap** or **No lifetime cap** — never a zero — and a project with both off reads **No limit — tracking spend only**.
 - **Total spend (EUR)** — the project's whole spend, in its **reporting currency**, which can differ from the budget currency. The **Reporting currency** control underneath sets a project override — see [Currencies and Exchange Rates](/cost/currencies#a-project-override).
@@ -42,8 +42,8 @@ The **Budget** tab on a project shows what the project has actually spent — co
 ## Setting the caps
 
 <Steps>
-	<Step title="Open the Budget tab">
-		Navigate to the project and select **Budget**. Org Admins see a **Set
+	<Step title="Open the Budgets & limits tab">
+		Navigate to the project and select **Budgets & limits**. Org Admins see a **Set
 		spending caps** panel.
 	</Step>
 	<Step title="Choose the Budget currency">
@@ -66,7 +66,7 @@ The **Budget** tab on a project shows what the project has actually spent — co
 	**keeps the amount you typed**, so switching it back on restores it.
 </Note>
 
-You can also set one cap when you create the project: the **New project** form asks for a **Budget currency**, a **Cap period** (**Every month** or **Total, for the life of the project**) and an amount. Add the other cap afterwards from the **Budget** tab. See [Projects](/projects/overview#creating-a-project).
+You can also set one cap when you create the project: the **New project** form asks for a **Budget currency**, a **Cap period** (**Every month** or **Total, for the life of the project**) and an amount. Add the other cap afterwards from the **Budgets & limits** tab. See [Projects](/projects/overview#creating-a-project).
 
 ### Why the budget currency locks
 
@@ -84,20 +84,20 @@ Each cap's bar turns **amber at 80%** and **red at 100%**, and Parlé warns in t
 	Budgets cap total spend over a period. To stop a single message from being
 	unexpectedly expensive, set a [per-message spending
 	limit](/models/model-policy#per-message-spending-limit), organization-wide or
-	stricter for this project on the same **Budget** tab.
+	stricter for this project on the same **Budgets & limits** tab.
 </Tip>
 
 **When a project reaches either cap, new messages in it are blocked.** The notice names the cap and its currency, and says who can fix it:
 
 > _"This project's monthly cap of £5,000.00 has been reached for this month. It resets on the 1st of next month. Only an organization admin can change it — use "Request a higher limit" to ask for one."_
 
-A lifetime cap reads the same way without the monthly reset sentence. The **Budget** tab shows _"This project has reached its monthly cap. New messages are blocked until an organization admin raises it."_
+A lifetime cap reads the same way without the monthly reset sentence. The **Budgets & limits** tab shows _"This project has reached its monthly cap. New messages are blocked until an organization admin raises it."_
 
 ### Requesting a higher limit
 
-Anyone on the project — including a Project Admin — can select **Request a higher limit**, in the blocked conversation or on the **Budget** tab, and add a short note explaining why. The request quotes the caps currently in force, in the project's own currency.
+Anyone on the project — including a Project Admin — can select **Request a higher limit**, in the blocked conversation or on the **Budgets & limits** tab, and add a short note explaining why. The request quotes the caps currently in force, in the project's own currency.
 
-An Org Admin answers it from **Requests** in the sidebar: they choose **Which cap** to raise (**Monthly** or **Lifetime**), enter a **New limit (GBP)** in the project's budget currency, and select **Approve & apply** — or reject it with a reason. An approval only raises a cap that is already switched on; switching a cap on or off is done on the **Budget** tab. Both the request and its outcome are recorded in the audit log.
+An Org Admin answers it from **Requests** in the sidebar: they choose **Which cap** to raise (**Monthly** or **Lifetime**), enter a **New limit (GBP)** in the project's budget currency, and select **Approve & apply** — or reject it with a reason. An approval only raises a cap that is already switched on; switching a cap on or off is done on the **Budgets & limits** tab. Both the request and its outcome are recorded in the audit log.
 
 <Tip>
 	Set caps slightly above your expected engagement cost to avoid mid-project
