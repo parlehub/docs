@@ -55,10 +55,10 @@ Opening the audit log and exporting it are themselves written to the audit log, 
 
 ## What the Audit Log Captures
 
-Every message (inbound and outbound), configuration change, member change, budget change, context file edit, tool call, and API key rotation is written to the audit log. Broadly:
+Every message (inbound and outbound), configuration change, member change, budget change, instructions edit, tool call, and API key rotation is written to the audit log. Broadly:
 
 - **Membership events** — user added to or removed from the org; user added to or removed from a project; role changed
-- **File events** — project file written or deleted; project context file (`agent.md`) edited
+- **File events** — project file written or deleted; project instructions edited
 - **Budget events** — project budget set or changed; spending caps changed
 - **Provider events** — AI model provider connected, disconnected, or its key rotated
 - **Tool events** — an integration connected, enabled on a project, or called in a conversation
