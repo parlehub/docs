@@ -12,7 +12,7 @@ Select **Usage** in the main sidebar. The report opens on the last 30 days, grou
 
 <Note>
 	The Usage screen is for **Org Admins**. Project Admins and members see their
-	own project's spend on that project's **Budget** tab — see
+	own project's spend on that project's **Budgets & limits** tab — see
 	[Budgets](/cost/budgets).
 </Note>
 
@@ -23,7 +23,7 @@ Every cost on this screen is in your organization's **reporting currency**, and 
 Costs recorded in another currency are converted month by month: each month's usage at Parlé's exchange rate for that month, then added together. Changing the reporting currency changes how the report is shown, never what was recorded.
 
 <Info>
-	A project can override the reporting currency for its own **Budget** tab. That
+	A project can override the reporting currency for its own **Budgets & limits** tab. That
 	override does not affect this screen — the organization's Usage report is
 	always in the organization's reporting currency.
 </Info>
@@ -175,7 +175,7 @@ This statement deliberately stays in the units your Azure invoice is billed in:
 
 ## One Canonical Ledger
 
-The Usage screen and Parlé's budget enforcement read from the same underlying token ledger, using the same month-by-month conversion. The spend a project's **Budget** tab shows against a cap is the same number that triggers the 80% warning and the pre-flight block.
+The Usage screen and Parlé's budget enforcement read from the same underlying token ledger, using the same month-by-month conversion. The spend a project's **Budgets & limits** tab shows against a cap is the same number that triggers the 80% warning and the pre-flight block.
 
 There is no lag, no reconciliation gap, and no difference between "reported spend" and "enforced spend." When a project shows £420.00 of a £500.00 monthly cap used, enforcement blocks at £500.00 — not at some independently calculated figure.
 

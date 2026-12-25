@@ -13,8 +13,8 @@ If your whole organization works in US dollars, nothing changes for you. Every s
 | Currency               | What it is                                                                                           | Where it is set                                                                                                                                                                     |
 | ---------------------- | ---------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Quote currency**     | The currency your agreement with a model provider is quoted and billed in. Costs are recorded in it. | On the provider's card, or on each Azure AI Foundry deployment, in **Org settings → Models**. See [Connecting Providers](/models/connecting-providers#setting-your-quote-currency). |
-| **Budget currency**    | The currency a project's monthly and lifetime caps are stated in.                                    | On the **New project** form, or the project's **Budget** tab. See [Budgets](/cost/budgets).                                                                                         |
-| **Reporting currency** | The currency the **Usage** report and a project's spend figures are shown in.                        | An organization default in **Org settings → Budgets & alerts**, with an optional override on a project's **Budget** tab. See [below](#reporting-currency).                          |
+| **Budget currency**    | The currency a project's monthly and lifetime caps are stated in.                                    | On the **New project** form, or the project's **Budgets & limits** tab. See [Budgets](/cost/budgets).                                                                                         |
+| **Reporting currency** | The currency the **Usage** report and a project's spend figures are shown in.                        | An organization default in **Org settings → Budgets & alerts**, with an optional override on a project's **Budgets & limits** tab. See [below](#reporting-currency).                          |
 
 The three are independent. A UK firm can pay Azure in GBP, cap a project in GBP, and show that project's spend in EUR for a French client — and neither the caps nor the report ever mix the two.
 
@@ -61,7 +61,7 @@ An inherited value can change with no action from you: add a second provider cre
 A project can report in a different currency from the rest of the organization.
 
 <Steps>
-	<Step title="Open the project's Budget tab">
+	<Step title="Open the project's Budgets & limits tab">
 		Under **Total spend**, find the **Reporting currency** list.
 	</Step>
 	<Step title="Pick a currency">
@@ -88,7 +88,7 @@ Project Admins and members see the result as a line of text — for example _"Re
 - **Exchange rates are monthly.** Parlé publishes one rate per currency for each calendar month.
 - **Each message is converted once, at the rate for the month it was sent.** October's usage is converted at October's rate and stays that way. A later rate change never restates a figure you have already reported.
 - **A total is a sum of per-month conversions.** When a report or a cap spans several months, each month's usage is converted at that month's rate and the results are added together — not one conversion of a grand total.
-- **Budget checks and screens use the same arithmetic**, so the figure that blocks a message is the figure you see on the project's **Budget** tab.
+- **Budget checks and screens use the same arithmetic**, so the figure that blocks a message is the figure you see on the project's **Budgets & limits** tab.
 - **Nothing is converted when it does not need to be.** A figure shown in the currency it was recorded in is exactly the amount as charged, with no rate applied.
 - **Usage from before Parlé published rates for a currency** is converted at the earliest rate Parlé holds for that currency. Those amounts are an approximation rather than that month's rate, and the assistant says so when it quotes them.
 
@@ -98,7 +98,7 @@ Every money figure states its currency. A figure in another currency than the on
 
 | Surface                               | What it shows                                                                                                                                                                                                                                   |
 | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Project **Budget** tab                | Caps, and spend against them, in the **budget currency**. **Total spend** and **Spend by conversation** in the project's **reporting currency**, named in the heading. The two are shown as separate facts and never netted against each other. |
+| Project **Budgets & limits** tab                | Caps, and spend against them, in the **budget currency**. **Total spend** and **Spend by conversation** in the project's **reporting currency**, named in the heading. The two are shown as separate facts and never netted against each other. |
 | Project cards on **Projects**         | Spend and each cap that is switched on, for example `limit £5,000.00 monthly · £20,000.00 lifetime`.                                                                                                                                            |
 | **Usage** report and its CSV          | **Total cost (GBP)** and a **Cost (GBP)** column in your reporting currency; the CSV has a `Currency` column. See [Usage Analytics](/cost/usage-analytics).                                                                                     |
 | Foundry reconciliation statement      | Each line in the currency that deployment is quoted in, so it can be held against your Azure invoice. It is **not** converted into your reporting currency.                                                                                     |
@@ -126,7 +126,7 @@ These are always USD, whatever your reporting currency is. Where they appear nex
 - **Your Parlé subscription**, billed in USD.
 - **Personal budgets** — for example _"Personal budget of \$100.00 USD for this period would be exceeded."_
 - **The organization's monthly spend cap** — the field is labelled **Cap (USD / month)**.
-- **The project consumption cap for platform services**, on the project's **Budget** tab — **Cap (USD / month)**.
+- **The project consumption cap for platform services**, on the project's **Budgets & limits** tab — **Cap (USD / month)**.
 
 ## If an exchange rate is missing
 
