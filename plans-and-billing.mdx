@@ -157,6 +157,33 @@ If your organization moves to a plan with fewer features, or goes over a limit o
 	Members](/admin/managing-members) if you need to reduce seats first.
 </Note>
 
+## What happens if your plan ends or is not paid
+
+If your trial or subscription ends, or payment fails for good, your plan is no longer active and Parlé pauses new AI work for the whole organization. This also applies if you signed up and never finished choosing a plan.
+
+| Paused until the plan is active | Keeps working |
+| --- | --- |
+| Sending messages, and regenerating or continuing replies | Reading every conversation, file, artifact and memory |
+| Research tasks, automations and agents working for other agents | Finding things by their exact words |
+| Tools the agent uses, including web search | Exporting conversations, files and your organization's data, where your plan includes it |
+| Dictation, new slide previews, and reading scanned documents | Settings, members and roles, and provider keys |
+| Preparing new files and knowledge for search by meaning | Choosing a plan and paying |
+
+You cannot create a new project either. Nothing is deleted.
+
+**A failed payment does not pause anything straight away.** While Stripe retries your card, everything keeps working and a banner asks an Org Admin to update the payment method.
+
+**To start again**, an Org Admin chooses or renews the plan in **Org settings → Organization → Plan & billing**. Everyone else sees a message to ask an Org Admin. New AI work is available as soon as the payment is confirmed:
+
+- Automations resume by themselves.
+- Press **Resume** on a research task that was paused.
+- Files and knowledge added in the meantime are prepared for search by themselves. This can take several hours, or up to a day after a long pause.
+
+<Note>
+	If your organization pays by invoice, this depends on the invoice and not on a
+	card. Parlé tells your Org Admins before an overdue invoice pauses new work.
+</Note>
+
 <Info>
 	See **Org settings → Organization → Current plan** in the app for the full
 	comparison and current pricing.
