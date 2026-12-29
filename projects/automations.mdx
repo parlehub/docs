@@ -1,0 +1,61 @@
+---
+title: "Automations: Have an Agent Work on a Schedule"
+sidebarTitle: "Automations"
+description: "Set up a job, such as a weekly digest, that an agent does by itself. Test it safely before you switch it on."
+---
+
+An automation is an agent that does a job by itself, on a schedule or when another system sends Parlé an event. A weekly status digest is a good first one.
+
+## Before you start
+
+- Automations need a **Business Elite** or **Enterprise** plan.
+- A **Project Admin** creates automations. They can also let project members create them.
+- Each run uses a model, so it counts toward the project's spending.
+
+## Set up an automation
+
+<video
+	controls
+	muted
+	playsInline
+	preload="metadata"
+	poster="/videos/set-up-an-automation.png"
+	className="w-full aspect-video rounded-xl"
+	src="/videos/set-up-an-automation.mp4"
+	aria-label="How to set up an automation (38 seconds, no sound). The same steps are written below."
+></video>
+
+<Steps>
+	<Step title="Open Automations">
+		In your project, select **Automations**, then **New automation**.
+	</Step>
+	<Step title="Set the schedule">
+		Enter a **Name** and choose **How often** it runs. Parlé shows the next three
+		runs, in the project's time zone.
+	</Step>
+	<Step title="Say what to do">
+		Choose an **Agent**, or **Blank Agent** to use only your instructions. Choose a
+		**Model**, and write what it should do each time.
+	</Step>
+	<Step title="Test it">
+		Select **Save as draft**, then **Dry run**. A dry run uses the model, but it
+		writes no files and sends nothing. It lists what it would have done.
+	</Step>
+	<Step title="Check the result">
+		Read what it wrote. If it isn't right, edit the instructions and run it again.
+	</Step>
+	<Step title="Switch it on">
+		Open the automation and select **Enable**. It now runs by itself.
+	</Step>
+</Steps>
+
+## Keep it under control
+
+- **Skills** sets what the automation may do. The summary beside the form says whether it can change anything.
+- **Limits** sets the most each run may spend, and how long it may take.
+- **Pause** stops it at any time. Parlé also pauses an automation by itself after five failed runs in a row.
+
+## Related
+
+- [Create an agent](/projects/agents) for the automation to use.
+- [Agents running unattended](/work-graph/agents#agents-running-unattended) for what an agent can see when nobody is watching.

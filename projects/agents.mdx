@@ -1,0 +1,70 @@
+---
+title: "Agents: Give Repeat Work Its Own Assistant"
+sidebarTitle: "Agents"
+description: "Build an agent with its own instructions, add it to a project, and ask it by name with @."
+---
+
+An agent is an assistant with its own instructions, such as a proposal writer that always answers in your firm's format. Your organization builds it once, and each project adds the agents it needs.
+
+## Before you start
+
+- Creating agents needs a **Business** plan or above.
+- **Org Admins**, **Business Admins** and **Agent Authors** can create agents. An admin makes someone an Agent Author on the **Agents** page.
+- A **Project Admin** adds an agent to their project.
+
+## Create an agent
+
+<video
+	controls
+	muted
+	playsInline
+	preload="metadata"
+	poster="/videos/create-an-agent.png"
+	className="w-full aspect-video rounded-xl"
+	src="/videos/create-an-agent.mp4"
+	aria-label="How to create an agent (42 seconds, no sound). The same steps are written below."
+></video>
+
+<Steps>
+	<Step title="Open Agents">
+		Select **Agents** in the main menu, then **Create agent**.
+	</Step>
+	<Step title="Name it">
+		Choose **Start from scratch**, a Parlé template, or an agent you already have.
+		Enter a **Name**, and a **Description** that says when to use it. Parlé
+		suggests the **@handle**, which can't be changed later.
+	</Step>
+	<Step title="Give it instructions">
+		Under **Instructions**, say what the agent is for and how it should answer.
+		You can also choose the integrations, knowledge sources and skills it may use.
+		Select **Create agent**.
+	</Step>
+	<Step title="Add it to a project">
+		In the project, go to **Project Setup → Agents & models** and select **Add
+		agent**. Choose the agent, check what it can use, and add it.
+	</Step>
+	<Step title="Ask it">
+		In a conversation, type **@**, choose the agent, then write your request. In a
+		new conversation, type the agent's whole handle, such as **@proposal-writer**:
+		the list shows agents once the first message is sent.
+	</Step>
+</Steps>
+
+<Warning>
+	Every Agent Author in your organization can read an agent's instructions. Never
+	put passwords or keys in them.
+</Warning>
+
+## Change or retire an agent
+
+On the **Agents** page:
+
+- **Edit** changes the agent everywhere it is used, including agents built on it.
+- **Archive** stops it being added to more projects.
+
+To take an agent out of one project, go to **Project Setup → Agents & models** and select **Remove**. Its earlier answers stay in their conversations.
+
+## Related
+
+- [Set up an automation](/projects/automations) to have an agent work on a schedule.
+- [Agents and Project IQ](/work-graph/agents) for what agents can read about a project's meetings and decisions.
