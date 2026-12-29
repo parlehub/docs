@@ -1,25 +1,26 @@
 ---
 title: "Roles and Permissions in Parlé"
 sidebarTitle: "Roles & Permissions"
-description: "Parlé has four roles — Org Admin, Project Admin, Member, and Personal. Learn what each role can do and how to assign roles to team members."
+description: "Parlé has five roles — Org Admin, Business Admin, Project Admin, Member, and Personal. Learn what each role can do and how to assign roles to team members."
 ---
 
-Parlé uses role-based access at two distinct levels: the organization level and the project level. Org-level roles control who can manage firm-wide settings like SSO, billing, storage, and member rosters. Project-level roles control who can do what inside a specific project. A person can be a Member at the org level but a Project Admin on a particular client engagement — the two levels are independent. This two-tier model lets you give senior staff or engagement leads control over their own projects without granting them access to firm-wide configuration.
+Parlé uses role-based access at two distinct levels: the organization level and the project level. Org-level roles control who can manage firm-wide settings like SSO, billing, storage, and member rosters, and who decides how the AI works across the firm. Project-level roles control who can do what inside a specific project. A person can be a Member at the org level but a Project Admin on a particular client engagement — the two levels are independent. This two-tier model lets you give senior staff or engagement leads control over their own projects without granting them access to firm-wide configuration.
 
 ## Role Overview
 
 | Role              | Scope              | Key Permissions                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | ----------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Org Admin**     | Org-wide           | Manage members and roles; configure SSO; connect storage providers; set org-wide model provider; manage billing and plan; set org-level usage caps; set every project's monthly and lifetime caps and its budget currency; set the organization's reporting currency and any project override; set provider and deployment quote currencies; approve or reject requests for a higher project limit; archive and restore projects; view all usage; read and export the audit log, and start organization data exports and download them (both Business plan and above) |
+| **Org Admin** | Org-wide | Everything a Business Admin can do, plus: invite members, set their personal budgets and change their roles; manage provider keys, models, model policy and Auto; set quote currencies; configure SSO, file storage and integrations; manage billing, seats and credit; set the org-wide spend cap and per-message limit; choose the organization's name, logo and reporting currency; set data-handling and Project IQ collection; read and export the audit log, and start organization data exports and download them (both Business plan and above) |
+| **Business Admin** | Org-wide | Manage the agent library and choose who is an Agent Author; edit organization instructions; manage organization knowledge (connecting a library or changing where it points is Org Admin only), skills, the brand kit and project roles; group projects by client and department; create projects; on any project they can see, set its caps, budget currency and reporting currency override, archive or restore it, and approve or reject requests for a higher limit; view organization usage |
 | **Project Admin** | Per-project        | Create and delete conversations; manage project members; set the **Project code** (your expense or billing code for the project); **view** the project's caps, budget currency, reporting currency and spend (read-only); request a higher limit                                                                                                                                                                                                 |
 | **Member**        | Per-project        | Create and participate in conversations; upload files to the project; use file tools (search, summarize, extract) against project documents; submit budget increase requests when blocked by a limit                                                                                                                                                                                                                                             |
 | **Personal**      | Private chats only | Run private AI conversations that are not shared with any project or org member; cannot see or access any project thread they are not explicitly added to                                                                                                                                                                                                                                                                                        |
 
 <Note>
-	On the **Business** plan and above, a project can be **Restricted** (private):
+	On the **Business** plan and above, a project can be **Private**:
 	it is hidden from the project list for everyone who is not one of its members.
-	Only its members — and Org Admins, who see every project — can see that it
-	exists. This is designed for sensitive matters — restructuring work,
+	Org Admins and Business Admins who are not members can list it and reach its
+	budget only through an [audited path](#project-visibility). This is designed for sensitive matters — restructuring work,
 	partner-level engagements, or any matter where even the existence of the
 	project is confidential.
 </Note>
@@ -45,26 +46,42 @@ The [Project IQ](/security/work-graph-permissions) uses the same roles, with one
 <Note>
 	**Inside a project, both admin roles act only through a real project role.**
 	They read a Public project like any organization member, and they do not see
-	Restricted projects they are not in, except through the audited outside path
+	Private projects they are not in, except through the audited outside path
 	that gives project metadata, the budget and the ability to add themselves as
 	Project Admin. Each of those actions is audited, and the self-add is also
 	reported to the project's admins. No Project IQ capability reaches into a
 	project's content on an admin's behalf.
 </Note>
 
+<Note>
+  **Agent Author** is not a role. It is a permission an Org Admin or Business Admin gives to individual members so they can create and edit agents, whatever their role.
+</Note>
+
+## Which org role should I give?
+
+The two admin roles split the work between the business side and IT:
+
+- **Business Admin** is for the people who decide how the AI works and how projects are set up, such as practice leads, operations managers and knowledge managers. They cannot invite people or change anyone's organization role, and they have no access to provider keys, model policy, SSO, file storage setup, integrations, billing, org-wide spend limits or the audit log.
+- **Org Admin** is for IT and whoever owns the account. They control people, sign-in, model access, storage, integrations and money, and can also do everything a Business Admin can.
+
+**Neither role is automatically inside every project.** Inside a project, both act only through their role on it, Project Admin or Member. Whoever creates a project becomes its Project Admin. See [Project visibility](#project-visibility).
+
+The Business Admin role is available on every plan. What a Business Admin manages still depends on your plan — for example, creating agents needs a plan that includes the agent library.
+
 ## Assigning Roles
 
 <Steps>
 	<Step title="Assign or change an org-level role">
-		Go to **Members** in the sidebar. Find the member in the list and click
+		Go to **People** in the sidebar. Find the member in the list and click
 		their name or the role badge next to it. Select the new role from the
 		dropdown. Changes take effect immediately.
 	</Step>
 	<Step title="Assign or change a project-level role">
 		Open the project and go to the **Members** tab. Find the member and click
 		the role badge next to their name. Select **Project Admin** or **Member**
-		from the dropdown. Only Org Admins and that project's Project Admins can
-		change project roles.
+		from the dropdown. Only that project's Project Admins can
+		change project roles. An Org Admin or Business Admin can add themselves as
+		Project Admin first, which is recorded.
 	</Step>
 	<Step title="Add a new member to a project">
 		From the project's **Members** tab, click **Add Member**, search for the
@@ -81,24 +98,24 @@ The [Project IQ](/security/work-graph-permissions) uses the same roles, with one
 
 ## Project Visibility
 
-Project visibility is strictly enforced on the server — it is not just a UI preference. Every project is either **Public** or **Restricted**:
+Project visibility is strictly enforced on the server — it is not just a UI preference. Every project is either **Public** or **Private**:
 
 - A **Public** project can be opened by anyone in your organization.
-- A **Restricted** (private) project can be seen and opened only by the people who have been added to it as members. For everyone else it does not appear in the project list, and a direct link to it behaves as though the project does not exist. Restricted projects are available on the Business plan and above.
+- A **Private** project can be seen and opened only by the people who have been added to it as members. For everyone else it does not appear in the project list, and a direct link to it behaves as though the project does not exist. Private projects are available on the Business plan and above.
 
-**Admins reach a Restricted project only through an audited path.** An Org Admin or Business Admin who is not a member of a Restricted project does not see its conversations or files. They can list it, see its metadata and budget, set the budget, archive it, or add themselves as Project Admin. Each of those actions is audited, and adding yourself or archiving is also told to the project's admins. If a matter must be kept from a particular person, that person should not be added to the project, and an admin who adds themselves leaves a record.
+**Admins reach a Private project only through an audited path.** An Org Admin or Business Admin who is not a member of a Private project does not see its conversations or files. They can list it, see its metadata and budget, set the budget, archive it, or add themselves as Project Admin. Each of those actions is audited, and adding yourself or archiving is also told to the project's admins. If a matter must be kept from a particular person, that person should not be added to the project, and an admin who adds themselves leaves a record.
 
 ## Budget Increase Requests
 
-Only **Org Admins** set a project's spending caps — a monthly cap, a lifetime cap, or both, in the project's own budget currency. A spend ceiling the spender can raise is not a cost control, so Project Admins and members see the caps read-only. See [Budgets](/cost/budgets).
+Only **Org Admins** and **Business Admins** set a project's spending caps — a monthly cap, a lifetime cap, or both, in the project's own budget currency. A spend ceiling the spender can raise is not a cost control, so Project Admins and members see the caps read-only. See [Budgets](/cost/budgets).
 
-When a send is blocked because the project has reached a cap, anyone on the project — a Member or a Project Admin — can select **Request a higher limit** directly from the conversation, or from the project's **Budget** tab.
+When a send is blocked because the project has reached a cap, anyone on the project — a Member or a Project Admin — can select **Request a higher limit** directly from the conversation, or from the project's **Budgets & limits** tab.
 
-An Org Admin answers the request from **Requests** in the sidebar: they choose which cap to raise, enter the new limit in the project's budget currency, and approve it — or reject it with a reason. Requests and their outcomes are recorded in the [audit log](/security/audit-log). Once approved, the new limit takes effect immediately and the member can continue their work.
+An Org Admin or Business Admin answers the request from **Waiting for you** at the top of the sidebar (its **Requests** tab lists requests only): they choose which cap to raise, enter the new limit in the project's budget currency, and approve it — or reject it with a reason. Requests and their outcomes are recorded in the [audit log](/security/audit-log). Once approved, the new limit takes effect immediately and the member can continue their work.
 
 <Tip>
 	Use project codes alongside budget caps to tie AI spend directly to client
 	matter numbers in your billing system. Set the **Project code** on the
-	project's **Project Details** tab and it will appear in usage exports for easy
+	project's **Project details** tab and it will appear in usage exports for easy
 	reconciliation. See [Expense Codes](/cost/expense-codes).
 </Tip>

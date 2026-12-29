@@ -15,10 +15,10 @@ This guide walks you through everything you need to go from a blank slate to a r
   <Step title="Create your organization">
     Click **Create organization**, enter your firm's name, and choose a plan and the number of seats. Then enter your payment details on Stripe's page to start your 7-day free trial. Your workspace opens as soon as you finish there. If you leave early, sign in again to pick up where you left off.
 
-    To bring colleagues in immediately, go to **Members** in the sidebar and enter their work email addresses. They'll receive an invitation and land in your organization after signing up. You can also share your organization's SSO slug so that anyone who authenticates through your identity provider joins automatically, subject to the role you assign new members by default.
+    To bring colleagues in immediately, go to **People** in the sidebar and enter their work email addresses. They'll receive an invitation and land in your organization after signing up. You can also share your organization's SSO slug so that anyone who authenticates through your identity provider joins automatically, subject to the role you assign new members by default.
   </Step>
   <Step title="Connect a model provider">
-    Select **Org settings** in the sidebar and open the **Models** tab. Parlé supports four providers on your own API keys — choose at least one to start:
+    Select **Org settings** in the sidebar and open the **Agents & models** tab. Parlé supports four providers on your own API keys — choose at least one to start:
 
     - **Anthropic** - Claude models
     - **OpenAI** - GPT models
@@ -32,18 +32,18 @@ This guide walks you through everything you need to go from a blank slate to a r
     Parlé also offers **Parlé Managed** models that need no key of your own, billed from your organization's credit wallet. See [Connecting Providers](/models/connecting-providers) for provider-by-provider detail.
   </Step>
   <Step title="Create a project">
-    Go to **Projects** and click **New project** (top right). Fill in:
+    Go to **Projects** and click **New project** (top right). Creating a project needs the Org Admin or Business Admin role; as the person who created the organization, you are an Org Admin. Fill in:
 
     - **Name** — typically the engagement name (e.g., *Ashworth M&A*)
-    - **Visibility** — **Public** (anyone in your organization can open it) or **Restricted** (members only). This cannot be changed later, so pick **Restricted** if you are unsure.
+    - **Visibility** — **Public** (anyone in your organization can open it) or **Private** (members only). This cannot be changed later, so pick **Private** if you are unsure.
     - **Budget currency** — USD, CAD, EUR or GBP. Pick the currency you report this work in; it is fixed once the project records any spend.
-    - **Cap period** and **Monthly cap** / **Total cap** — the maximum model spend you want to allow on this project, either **Every month** or as a **Total, for the life of the project**. Parlé blocks new messages once the cap is reached and warns the team at 80%. Set **0** for no limit; spend is still tracked, and the project is created with no cap at all and in USD. (On the **Budget** tab afterwards, a cap is switched on or off with a tick rather than by typing 0, so a ticked cap there needs an amount above zero.) See [Budgets](/cost/budgets).
+    - **Cap period** and **Monthly cap** / **Total cap** — the maximum model spend you want to allow on this project, either **Every month** or as a **Total, for the life of the project**. Parlé blocks new messages once the cap is reached and warns the team at 80%. Set **0** for no limit; spend is still tracked, and the project is created with no cap at all and in USD. (On the **Budgets & limits** tab afterwards, a cap is switched on or off with a tick rather than by typing 0, so a ticked cap there needs an amount above zero.) See [Budgets](/cost/budgets).
     - **Available models** — every model your org enabled is ticked; untick any you want blocked here.
     - **Storage** — **Parlé Cloud Storage** needs no setup and is the default.
 
     Click **Create project**. You land in the project workspace as its **Project Admin**.
 
-    If you picked a currency other than USD and creation is refused with _"Parl_é _can't currently price budgets in GBP, so this budget can't be saved yet…"_, Parlé has not published an exchange rate for that currency yet — a Parlé issue, not yours, and the project was not created. Try again shortly, or create the project with the cap at 0 and set its currency and caps on the **Budget** tab before the project records any spend. See [Troubleshooting](/projects/overview#troubleshooting).
+    If you picked a currency other than USD and creation is refused with _"Parl_é _can't currently price budgets in GBP, so this budget can't be saved yet…"_, Parlé has not published an exchange rate for that currency yet — a Parlé issue, not yours, and the project was not created. Try again shortly, or create the project with the cap at 0 and set its currency and caps on the **Budgets & limits** tab before the project records any spend. See [Troubleshooting](/projects/overview#troubleshooting).
   </Step>
   <Step title="Start a conversation">
     Open your new project and click **New Conversation**. Select a model from the dropdown — the list shows only models available on your connected providers. Type your first message and press **Send**.

@@ -4,26 +4,27 @@ sidebarTitle: "Usage Analytics"
 description: "View and export AI spend by project, team member, provider, model and Auto tier across any date range, and see what prompt caching saved, in your organization's reporting currency."
 ---
 
-The **Usage** screen gives Org Admins a complete picture of AI spend across every project, team member, provider, and model in the organization, read from the same ledger that enforces your budgets. Instead of reconciling line items from multiple provider invoices, you get one view — drillable by the dimensions that matter for professional services billing, in the currency your organization reports in. Use it to spot high-spend engagements before they reach a cap, identify which models your team reaches for most, or pull the export your finance team needs.
+The **Usage** screen gives Org Admins and Business Admins a complete picture of AI spend across every project, team member, provider, and model in the organization, read from the same ledger that enforces your budgets. Instead of reconciling line items from multiple provider invoices, you get one view — drillable by the dimensions that matter for professional services billing, in the currency your organization reports in. Use it to spot high-spend engagements before they reach a cap, identify which models your team reaches for most, or pull the export your finance team needs.
 
 ## Opening the Usage screen
 
-Select **Usage** in the main sidebar. The report opens on the last 30 days, grouped by project.
+Select **Usage & value** in the main sidebar, under **Organization**. The page has three tabs: **Overview**, **Details** and **AI value** (see [AI Value](/cost/ai-value)). The report on **Details** opens on the last 30 days, grouped by project.
 
 <Note>
-	The Usage screen is for **Org Admins**. Project Admins and members see their
-	own project's spend on that project's **Budget** tab — see
-	[Budgets](/cost/budgets).
+	The Usage screen is for **Org Admins** and **Business Admins**. Project Admins and members see their
+	own project's spend on that project's **Budgets & limits** tab — see
+	[Budgets](/cost/budgets). Both see spend on Private projects they aren't a member of only as one
+	combined **Other projects** row, so totals still add up without revealing those projects.
 </Note>
 
 ## The currency of the report
 
-Every cost on this screen is in your organization's **reporting currency**, and says so: the headline reads **Total cost (GBP)** and the table column reads **Cost (GBP)**. An Org Admin sets the reporting currency in **Org settings → Budgets & alerts → Reporting currency** — see [Currencies and Exchange Rates](/cost/currencies#reporting-currency).
+Every cost on this screen is in your organization's **reporting currency**, and says so: the headline reads **Total cost (GBP)** and the table column reads **Cost (GBP)**. An Org Admin sets the reporting currency in **Org settings → Budgets & limits → Reporting currency** — see [Currencies and Exchange Rates](/cost/currencies#reporting-currency).
 
 Costs recorded in another currency are converted month by month: each month's usage at Parlé's exchange rate for that month, then added together. Changing the reporting currency changes how the report is shown, never what was recorded.
 
 <Info>
-	A project can override the reporting currency for its own **Budget** tab. That
+	A project can override the reporting currency for its own **Budgets & limits** tab. That
 	override does not affect this screen — the organization's Usage report is
 	always in the organization's reporting currency.
 </Info>
@@ -175,7 +176,7 @@ This statement deliberately stays in the units your Azure invoice is billed in:
 
 ## One Canonical Ledger
 
-The Usage screen and Parlé's budget enforcement read from the same underlying token ledger, using the same month-by-month conversion. The spend a project's **Budget** tab shows against a cap is the same number that triggers the 80% warning and the pre-flight block.
+The Usage screen and Parlé's budget enforcement read from the same underlying token ledger, using the same month-by-month conversion. The spend a project's **Budgets & limits** tab shows against a cap is the same number that triggers the 80% warning and the pre-flight block.
 
 There is no lag, no reconciliation gap, and no difference between "reported spend" and "enforced spend." When a project shows £420.00 of a £500.00 monthly cap used, enforcement blocks at £500.00 — not at some independently calculated figure.
 

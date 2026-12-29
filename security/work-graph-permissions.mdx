@@ -42,7 +42,7 @@ When Parlé reads an item with a person's own connected account, it is visible i
 
 - **No Parlé role widens an item.** Project membership, Project Admin and Org Admin do not make someone else's mirrored items visible. An Org Admin does not see another person's mirrored mail or meetings.
 - **A hidden item looks like a missing one.** Filtering happens in the database query, before ranking, counting and paging, so a hidden item cannot change an order, a count or a "more results" flag. Asking for one by id gives the same answer as asking for an id that never existed.
-- **Parlé's own records follow Parlé's own rules.** A meeting added in Parlé to a Restricted project is hidden from anyone outside that project.
+- **Parlé's own records follow Parlé's own rules.** A meeting added in Parlé to a Private project is hidden from anyone outside that project.
 - **A link is visible only if you can see both ends.** A suggested decision or action item that was drawn from an item is visible only to people who can open that item.
 
 <Warning>
@@ -118,7 +118,7 @@ A project conversation is read by everyone who can read the project, so an answe
 | Where the answer is shown | Who counts as the audience | What a source item needs |
 | --- | --- | --- |
 | A personal conversation | Its owner | Visible to the owner |
-| A conversation in a Restricted project | The project's current members | Visible to every member, or shared with the project |
+| A conversation in a Private project | The project's current members | Visible to every member, or shared with the project |
 | A conversation in a Public project | Every active member of the organization | Visible to the whole organization, or shared with the project. In practice, only Parlé records and items shared with the project. |
 | An unattended run | Not applicable | Shared with the project only |
 | A conversation posted to a bound Teams channel | Cannot be enumerated by Parlé | No source items at all |
@@ -184,11 +184,11 @@ Project IQ is an entitlement. Business Elite and Enterprise include it by defaul
 ## Answering the security questionnaire
 
 <Accordion title="Can an admin read a transcript they weren't in?">
-	Not because they are an admin. A transcript stored in a project can be read by anyone who can read that project: every member of the organization if it is Public, or its members if it is Restricted. Org Admin and Business Admin are not implicit Project Admins, and neither can open a Restricted project they are not a member of, except through an audited outside path that gives project metadata and budget access, not content. A transcript that has not been shared with a project and exists only at the source is not visible to an admin: no Parlé role widens a person's own mirrored items.
+	Not because they are an admin. A transcript stored in a project can be read by anyone who can read that project: every member of the organization if it is Public, or its members if it is Private. Org Admin and Business Admin are not implicit Project Admins, and neither can open a Private project they are not a member of, except through an audited outside path that gives project metadata and budget access, not content. A transcript that has not been shared with a project and exists only at the source is not visible to an admin: no Parlé role widens a person's own mirrored items.
 </Accordion>
 
 <Accordion title="Who can see a meeting that was shared with a project?">
-	Anyone who can read the project's conversations. In a Public project that is every active member of your organization. In a Restricted project it is the project's members. This is the effect of the sharer's choice to share it, and Project Admins are notified when it happens.
+	Anyone who can read the project's conversations. In a Public project that is every active member of your organization. In a Private project it is the project's members. This is the effect of the sharer's choice to share it, and Project Admins are notified when it happens.
 </Accordion>
 
 <Accordion title="What happens when someone leaves?">
