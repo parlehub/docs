@@ -102,6 +102,7 @@
               "work-graph/connecting-sources",
               "work-graph/meetings",
               "work-graph/project-views",
+              "work-graph/risks",
               "work-graph/agents",
               "work-graph/my-data"
             ]
