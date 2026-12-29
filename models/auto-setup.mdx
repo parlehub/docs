@@ -14,8 +14,19 @@ An Org Admin sets up [Auto](/models/auto) once, for the whole organization. You 
 
 ## Choose your tier models and switch Auto on
 
+<video
+	controls
+	muted
+	playsInline
+	preload="metadata"
+	poster="/videos/set-up-auto.png"
+	className="w-full aspect-video rounded-xl"
+	src="/videos/set-up-auto.mp4"
+	aria-label="How to set up Auto (34 seconds, no sound). The same steps are written below."
+></video>
+
 <Steps>
-	<Step title="Open the Models tab">
+	<Step title="Open Agents & models">
 		Go to **Org settings → Agents & models** and find the **Auto** card.
 	</Step>
 	<Step title="Choose the Everyday model">
@@ -33,8 +44,7 @@ An Org Admin sets up [Auto](/models/auto) once, for the whole organization. You 
 		can leave it empty.
 	</Step>
 	<Step title="Switch Auto on and save">
-		Tick **Switch Auto on** and select **Save Auto settings**. Auto now appears
-		at the top of the model picker for everyone in your organization.
+		Switch **Auto on**, then select **Save**. Auto now appears at the top of the model picker for everyone in your organization.
 	</Step>
 </Steps>
 
@@ -49,14 +59,14 @@ An Org Admin sets up [Auto](/models/auto) once, for the whole organization. You 
 
 Out of the box, new conversations start on your organization's default model, not on Auto. To make Auto the starting point:
 
-- **For the whole organization:** on the **Auto** card, select **Make Auto the default**. The model that used to be the default now shows a **Default when Auto is off** label. That is where new conversations go if Auto stops being available.
+- **For the whole organization:** in the **Default model** card, choose **Auto** and select **Save**. The model that used to be the default now shows a **Default when Auto is off** label. That is where new conversations go if Auto stops being available.
 - **For yourself:** anyone can choose Auto as their own default model in their profile.
 
 If Auto is the default but can't be used (for example, it has been switched off), new conversations open on the next default instead, with a one-line note saying why. Nothing is changed for you: switching Auto back on makes it the default again.
 
 ## Set where Auto starts in a project
 
-Some engagements always need a stronger model. A **Project Admin** or **Org Admin** can set a project's **Auto starting tier** on the project's **Agents & models** tab.
+Some engagements always need a stronger model. A project's **Project Admin** can set its **Auto starting tier** in **Project Setup → Agents & models**.
 
 | Starting tier              | What happens in this project                                                                                     |
 | -------------------------- | ---------------------------------------------------------------------------------------------------------------- |
@@ -64,7 +74,7 @@ Some engagements always need a stronger model. A **Project Admin** or **Org Admi
 | **Standard**               | Auto never drops below the Standard model in this project.                                                       |
 | **Frontier**               | Every Auto message in this project uses the Frontier model. Deep isn't shown, because there is nothing stronger. |
 
-Choosing a higher starting tier shows the price difference first, because it raises the cost of every Auto message in the project. Select **Save starting tier** to apply it. Budgets and the per-message spending limit still apply.
+Choosing a higher starting tier shows the price difference first, because it raises the cost of every Auto message in the project. Select **Save** to apply it. Budgets and the per-message spending limit still apply.
 
 <Note>
 	**Frontier** is offered only when your organization has a Frontier model. If
