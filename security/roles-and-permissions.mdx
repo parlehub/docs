@@ -16,7 +16,7 @@ Parlé uses role-based access at two distinct levels: the organization level and
 | **Personal**      | Private chats only | Run private AI conversations that are not shared with any project or org member; cannot see or access any project thread they are not explicitly added to                                                                                                                                                                                                                                                                                        |
 
 <Note>
-	On the **Business** plan and above, a project can be **Restricted** (private):
+	On the **Business** plan and above, a project can be **Private**:
 	it is hidden from the project list for everyone who is not one of its members.
 	Only its members — and Org Admins, who see every project — can see that it
 	exists. This is designed for sensitive matters — restructuring work,
@@ -45,7 +45,7 @@ The [Project IQ](/security/work-graph-permissions) uses the same roles, with one
 <Note>
 	**Inside a project, both admin roles act only through a real project role.**
 	They read a Public project like any organization member, and they do not see
-	Restricted projects they are not in, except through the audited outside path
+	Private projects they are not in, except through the audited outside path
 	that gives project metadata, the budget and the ability to add themselves as
 	Project Admin. Each of those actions is audited, and the self-add is also
 	reported to the project's admins. No Project IQ capability reaches into a
@@ -81,12 +81,12 @@ The [Project IQ](/security/work-graph-permissions) uses the same roles, with one
 
 ## Project Visibility
 
-Project visibility is strictly enforced on the server — it is not just a UI preference. Every project is either **Public** or **Restricted**:
+Project visibility is strictly enforced on the server — it is not just a UI preference. Every project is either **Public** or **Private**:
 
 - A **Public** project can be opened by anyone in your organization.
-- A **Restricted** (private) project can be seen and opened only by the people who have been added to it as members. For everyone else it does not appear in the project list, and a direct link to it behaves as though the project does not exist. Restricted projects are available on the Business plan and above.
+- A **Private** project can be seen and opened only by the people who have been added to it as members. For everyone else it does not appear in the project list, and a direct link to it behaves as though the project does not exist. Private projects are available on the Business plan and above.
 
-**Admins reach a Restricted project only through an audited path.** An Org Admin or Business Admin who is not a member of a Restricted project does not see its conversations or files. They can list it, see its metadata and budget, set the budget, archive it, or add themselves as Project Admin. Each of those actions is audited, and adding yourself or archiving is also told to the project's admins. If a matter must be kept from a particular person, that person should not be added to the project, and an admin who adds themselves leaves a record.
+**Admins reach a Private project only through an audited path.** An Org Admin or Business Admin who is not a member of a Private project does not see its conversations or files. They can list it, see its metadata and budget, set the budget, archive it, or add themselves as Project Admin. Each of those actions is audited, and adding yourself or archiving is also told to the project's admins. If a matter must be kept from a particular person, that person should not be added to the project, and an admin who adds themselves leaves a record.
 
 ## Budget Increase Requests
 

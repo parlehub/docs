@@ -55,11 +55,11 @@ At the top level of the zip:
 Inside each project folder:
 
 - **`Project-Settings.json`** — the project's name, project code, description, visibility, time zone, memory setting, budget caps and currency, the agents available in it, and which tools are enabled.
-- **`Project-Instructions.md`** and **`Project-Context-Files/`** — the project's instructions and any other context files, as currently written.
+- **`Project-Instructions.md`** and **`Project-Context-Files/`** — the project's instructions and any other instruction files, as currently written.
 - **`Conversations/`** — one JSON file per conversation in the project, archived conversations included. A file holds the conversation's messages in order with their author (as a user id), role, status, model, token counts, and a record of each tool call (the tool, its outcome and the file paths it touched). If a conversation was branched by editing and resending a message, the file holds the branch you would continue today, and records how many messages sit on other branches.
 - **`Artifacts/`** — each published artifact as a standalone `.html` file, plus `Artifacts.json` listing what was written and what was skipped. An artifact that was never published has nothing to export and is listed as skipped.
 - **`Project-Memory.json`** — the project's memory facts in every status, with who proposed them (as a user id) and where they came from.
-- **`Research-Tasks/`** — the project's Research Tasks: goal, acceptance criteria, due date, spend limit, status and timestamps. Each task's transcript is in `Conversations/`.
+- **`Research-Tasks/`** — the project's research tasks: goal, acceptance criteria, due date, spend limit, status and timestamps. Each task's transcript is in `Conversations/`.
 - **`Decisions.json`** and **`Action-Items.json`** — every decision (with its deciders) and every action item of the project, with who created, changed and confirmed each, how it was created, any decision that replaced it, and a pointer to its source. The source's own content is not written. A decider or owner who was removed from Project IQ reads "Removed person". Each file is left out when the project has none.
 - **`Tasks-and-Deliverables.json`** — every task in the order the task list shows, every deliverable, and the deliverable suggestions made from a contract review. A task sent to Planner or Jira is written as Parlé's read-only copy.
 - **`Task-Tool.json`** — the Planner or Jira connection the project is bound to, Parlé's link to each task (the vendor's id, the link and the state Parlé last read), and proposals still waiting. It never holds credentials or text from Planner or Jira. Left out when the project has no connection.
