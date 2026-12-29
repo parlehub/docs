@@ -46,6 +46,7 @@
             "pages": [
               "projects/overview",
               "projects/conversations",
+              "projects/attach-records",
               "projects/shared-context",
               "projects/file-tools",
               "projects/file-search"
