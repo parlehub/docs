@@ -29,6 +29,7 @@ Creating one takes under a minute. The parts that make it genuinely useful — m
     - **Name** — required, e.g. `Q3 Research`. Shown on the project card and everywhere the project is referenced.
     - **Description** — optional; one line on what the project is for.
     - **Project code** — optional; your own accounting reference for the project, such as a matter number, cost centre or expense code. It appears beside the project's spend in usage reports and CSV exports. See [Expense Codes](/cost/expense-codes).
+    - **Client** or **Department** — optional, shown when your organization groups projects that way. A project has a client or a department, never both: choosing one clears the other. See [Clients and departments](/projects/clients-and-departments).
   </Step>
   <Step title="Choose visibility">
     - **Public** — anyone in your organization can open this project. Members are still used to decide who is a Project Admin.
@@ -65,34 +66,36 @@ Creating one takes under a minute. The parts that make it genuinely useful — m
 
 ## The project workspace
 
-The project workspace has one tab per area of setup.
+A project's tabs run along the top: **Overview** (with Project IQ), **Conversations**, **Research**, **Plan**, **Project IQ**, **Files**, **Artifacts**, **Automations**, **Usage & value** and **Project Setup**. Each one answers one question:
 
 <CardGroup cols={2}>
   <Card title="Conversations" icon="messages" href="/projects/conversations">
     Shared AI threads. Everyone on the project sees them and can pick any of them up.
   </Card>
 
+<Card title="Project IQ" icon="network" href="/work-graph/project-views">
+	The project's meetings, tasks, decisions, deliverables and timeline, and
+	**To review**: what Parlé suggested and a person still has to confirm.
+</Card>
+
 <Card title="Files" icon="folder-open" href="/projects/file-tools">
 	The project's file area, which the team and the agent both use.
 </Card>
 
-<Card title="Project Details" icon="sliders">
-	Storage configuration and `agent.md`, the project's standing instructions.
+<Card title="Usage & value" icon="chart-line" href="/cost/ai-value">
+	What the project's AI work is worth, and its usage reports.
 </Card>
 
-<Card title="Members" icon="users" href="/security/roles-and-permissions">
-	Who is on the project, and who administers it.
+<Card title="Project Setup" icon="sliders">
+	Everything you configure: **Project details**, **Members**, **Agents &
+	models**, **Knowledge & files**, **Budgets & limits**, **Integrations** and
+	**Project IQ**.
 </Card>
-
-<Card title="Budget" icon="dollar-sign" href="/cost/budgets">
-	The project's monthly and lifetime caps and actual spend per conversation,
-	plus its model policy, per-message spending limit and Auto starting tier.
-</Card>
-
-  <Card title="Tools" icon="plug" href="/tools/integrations">
-    Which of your organization's connected integrations this project may use.
-  </Card>
 </CardGroup>
+
+Inside **Project Setup**, **Knowledge & files** holds the project's instructions, its knowledge sources and its **Project Memory**: what the team asked Parlé to remember. Every reader of the project can see Project Memory there; with the project's memory switched off the section says so, and who can switch it on.
+
+Old links to the former **IQ Overview**, **Memory**, **Review** and **AI Value** tabs still open their new places.
 
 ## Adding members
 
@@ -119,6 +122,22 @@ Change someone's access or role directly in the roster, or **Remove** them. Ever
 	People must already be members of your organization before they can be added
 	to a project. See [Managing Members](/admin/managing-members).
 </Note>
+
+### Asking for someone to be invited
+
+A Project Admin who cannot invite people to the organization sees **Ask to invite** on **Project Setup › Members**, beside "Not here? Ask an Org Admin to invite them". Enter their email address, the access they should have in this project, and an optional note, then send it.
+
+The request goes to your Org Admins, in **Waiting for you** on the **Requests** tab. An Org Admin chooses the person's organization role and selects **Send invitation**, which sends your organization's normal invitation, naming the project and the role there. Or they decline it with a reason. You are told either way, and you can follow it under **My requests**.
+
+| What you see | Why | What to do |
+| --- | --- | --- |
+| The form offers **Add member** | The person is already in your organization | Add them from the roster |
+| The address is refused | Your organization requires single sign-on and the address is not on one of its sign-on domains | Ask an Org Admin which addresses can join |
+| There is nobody to ask | The project is Private and no Org Admin is on it, so none of them could see the request | Ask an Org Admin to join the project first, or to invite the person from the **People** page |
+| Refused as a duplicate | There is already an open request for that person and project | Wait for the answer to the first one |
+| The request stays open with a reason | When an Org Admin approved it, there was no free seat, the address failed the sign-on rule, or the person had joined meanwhile | The Org Admin fixes the cause (for example adds a seat) and approves again |
+
+The address you enter is seen only by you and the people who can answer the request.
 
 ## Pointing the project at storage
 
@@ -151,7 +170,7 @@ SharePoint and Google Drive only appear if an Org Admin has enabled them for you
 
 ## Enabling tools
 
-If your organization has connected integrations, open the **Tools** tab and switch on the ones this project should have. Nothing is enabled by default — an integration is available to a project only once it is toggled on there. See [Integrations](/tools/integrations).
+If your organization has connected integrations, open **Project Setup › Integrations** and switch on the ones this project should have. Nothing is enabled by default — an integration is available to a project only once it is toggled on there. See [Integrations](/tools/integrations).
 
 ## Archiving and restoring a project
 
@@ -197,7 +216,7 @@ To restore one, go to the **Projects** page and open the collapsed **Archived** 
 | Nobody can chat in the new project                                                                                | No models enabled, or the project's model policy leaves none usable                                                                                                                                                                                   | Check the project's [model policy](/models/model-policy) on the **Budget** tab, then the organization's enabled models and policy                                                                                                                                                                                            |
 | A message is refused: an admin has restricted this model                                                          | The organization's or project's [model policy](/models/model-policy) doesn't allow that model                                                                                                                                                         | Select **Continue with …** to resend on an allowed model, or ask an admin to change the policy                                                                                                                                                                                                                               |
 | A message is refused for its cost, not the budget                                                                 | It is over the [per-message spending limit](/models/model-policy#per-message-spending-limit)                                                                                                                                                          | Compact the conversation or start a new one, or select **Request a higher limit**                                                                                                                                                                                                                                            |
-| SharePoint or Google Drive not offered under Storage                                                              | The provider is not enabled for your organization                                                                                                                                                                                                     | An Org Admin enables it in Org settings → Files & search → File storage                                                                                                                                                                                                                                                      |
+| SharePoint or Google Drive not offered under Storage                                                              | The provider is not enabled for your organization                                                                                                                                                                                                     | An Org Admin enables it in Org settings → Knowledge & files → File storage                                                                                                                                                                                                                                                      |
 | Saving storage fails a connectivity check                                                                         | Parlé has not been granted access to that site or Shared Drive                                                                                                                                                                                        | Grant access on the provider's side first, then save again                                                                                                                                                                                                                                                                   |
 | Someone cannot open the project                                                                                   | It is **Restricted** and they are not a member                                                                                                                                                                                                        | Add them on the **Members** tab                                                                                                                                                                                                                                                                                              |
 | Cannot find someone in the add-member list                                                                        | They are not in your organization yet, are deactivated, or are already on the project                                                                                                                                                                 | Invite them to the organization first                                                                                                                                                                                                                                                                                        |

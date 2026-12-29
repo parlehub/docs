@@ -1,0 +1,98 @@
+---
+title: "Clients and Departments: Grouping Projects Above the Project"
+sidebarTitle: "Clients and Departments"
+description: "Group Parlé projects by the client they are for or the department whose internal work they are. A project has a client or a department, never both. Give a department its own knowledge, like a client's."
+icon: "building"
+---
+
+Your organization can group projects by **client** (the work is for a client) and by **department** (the work is a department's own internal work). Clients and departments are a level above their projects: each has its own page, and a project's header names the one it belongs to.
+
+## Switching grouping on
+
+A Business Admin or Org Admin goes to **Org settings → Clients & departments** and switches on **Group projects by client**, **Group projects by department**, or both.
+
+While a grouping is switched off, projects do not show it, and a project's stored client or department comes back when it is switched on again. Grouping does not depend on your plan: the switch is the only control.
+
+## Where to find them
+
+Business Admins and Org Admins see one entry under **Work** in the sidebar:
+
+- **Clients**, when only client grouping is on.
+- **Departments**, when only department grouping is on.
+- **Clients & departments**, when both are on. Each page then has a **Clients** / **Departments** tab bar.
+
+The client and department pages are for Business Admins and Org Admins only. Anyone else who opens one sees who can open it. Everyone can still see the names of clients and departments where they choose one for a project, or group the **Projects** page by them.
+
+## A project has a client or a department, never both
+
+A project is client work, a department's internal work, or neither. It can never have both.
+
+- **When you create a project**, the **New project** form offers **Client** and **Department** when that grouping is on. Both are optional. Choosing one clears the other.
+- **On an existing project**, the **Client or department** card is on **Project Setup › Project details**. Choosing a client clears the department in the same save, and the other way round.
+- **To classify several projects at once**, a Business Admin or Org Admin can use the prompt that says how many projects have no client or department. It fills only projects that have neither.
+- A project from before this rule that has both shows both on its card, and asks you to keep one. Until then it counts as its client's work.
+
+There is not yet a way to clear a project back to neither once it has a client or a department.
+
+## A project's header
+
+The top of a project reads **Projects / Client › Project**, **Projects / Department › Project**, or just the project's name. Business Admins and Org Admins can select the client or department to open its page. For everyone else it is plain text, so a member learns only the client or department of the projects they can open.
+
+## A client's page
+
+A client's page is the home of its projects, its knowledge, its contracts and its spend. For someone who can see organization usage as well, it also lists the client's latest **Statements**, each opening the statement, with a link to all of them.
+
+## A department's page
+
+A department's page shows its projects, its budget, its spend and its knowledge.
+
+- **A department's budget** applies to the projects in that department that have no client. They count as the department's internal work.
+- **Department time is never billed.** If a project leaves a department for a client, the spend recorded while it was in the department stays with the department and is not put on the client's statement.
+
+## Department knowledge
+
+A department can have its own knowledge sources, which reach its projects the way a client's knowledge reaches the client's projects. Use it for the guides, policies and standards one department works to.
+
+<Note>
+	**Plan:** department knowledge is part of Knowledge IQ, on the **Business
+	Elite plan and above**, and needs department grouping switched on.
+</Note>
+
+<Steps>
+	<Step title="Add a source">
+		A Business Admin or Org Admin opens the department's page and goes to its
+		**Knowledge** section. Add text, upload files, or connect a SharePoint
+		library. A department can have up to 10 sources.
+	</Step>
+	<Step title="Choose where it applies">
+		Each source has its own **Available by default** switch. On, it reaches
+		every project in the department. Off, it reaches only the projects you add
+		it to. You can add a source to a project, or remove it, from the same
+		section.
+	</Step>
+	<Step title="A project can opt out">
+		A project's admin sees the source in the project's knowledge settings,
+		under **Department knowledge**, and can switch it on or off for that
+		project.
+	</Step>
+</Steps>
+
+Everyone in the department's projects that a source reaches can read it through the agent. Keep a confidential source off by default, and add it only to the projects that need it. When the agent quotes a department source it cites it as **(department)**.
+
+- **Only projects without a client read it.** A project that has a client never reads department knowledge, even an older project that has both.
+- **Moving a project out of the department** (to another department, to a client, or to neither) stops it reading the department's knowledge from its next message. Nothing is deleted. If the project comes back, its old settings apply again.
+- **Switching department grouping off, or archiving the department,** works the same way: the sources stop being read and are kept.
+- **If your plan no longer includes Knowledge IQ**, nothing new is read, and every source stays listed so you can still reduce or delete it.
+- Adding, changing and removing department knowledge is recorded in the [audit log](/security/audit-log).
+
+To make a source searchable, Parlé sends its text to its embedding provider, as for [organization knowledge](/knowledge/organization-knowledge).
+
+## Troubleshooting
+
+| What you see | Why | What to do |
+| --- | --- | --- |
+| "A project can have a client or a department, not both" | A save tried to give the project both | Choose one. The other is cleared |
+| No **Clients** or **Departments** entry in the sidebar | Grouping is switched off, or you are not a Business Admin or Org Admin | Ask an admin, or switch it on in **Org settings → Clients & departments** |
+| A client or department page says who can open it | Those pages are for Business Admins and Org Admins | Ask one of them; your project still names its client or department |
+| A Project Admin cannot move a project out of a department to a client | The department has a budget cap, so a Project Admin cannot move work out of it | Ask a Business Admin or Org Admin to move it |
+| The agent does not quote a department source | The project has a client, the source is off for this project, the project left the department, or the plan does not include Knowledge IQ | Check each in turn |

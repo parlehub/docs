@@ -18,7 +18,7 @@ The policy applies everywhere a model is chosen: the model picker, every message
 
 | Level            | Who                        | Where                                    | What it does                                           |
 | ---------------- | -------------------------- | ---------------------------------------- | ------------------------------------------------------ |
-| **Organization** | Org Admin                  | **Org settings → Models → Model policy** | Applies to every project and to personal conversations |
+| **Organization** | Org Admin                  | **Org settings → Agents & models → Model policy** | Applies to every project and to personal conversations |
 | **Project**      | Project Admin or Org Admin | The project's **Budget** tab             | Adds stricter rules for one project                    |
 
 A project's rules can only **narrow** the organization's rules, never widen them. If a project rule would allow something the organization's rules don't, you're told before you can save.
@@ -63,7 +63,7 @@ If someone sends on a model the policy doesn't allow, the message isn't sent. In
 
 - **Why:** an admin has restricted that model. It never says which rule, or who set it.
 - **A way to carry on:** **Continue with …** on one suggested model, the lowest-priced model the policy allows that can still do the job (including using tools, if the conversation has used them). One click resends the same message in the same conversation. That send is checked again, so a policy that changed in between still applies.
-- **Who can change it:** a link to the relevant policy for an admin who can lift it. A Project Admin stopped by an **organization** rule gets **Ask an organization admin to change the policy**, which sends a request to the Org Admins' **Requests** queue.
+- **Who can change it:** a link to the relevant policy for an admin who can lift it. A Project Admin stopped by an **organization** rule gets **Ask an organization admin to change the policy**, which sends a request to the Org Admins. They find it in **Waiting for you**, on its **Requests** tab.
 
 ## Per-message spending limit
 
@@ -71,7 +71,7 @@ A **per-message spending limit** caps what one message may cost. A message whose
 
 | Level                       | Who                        | Where                                                            |
 | --------------------------- | -------------------------- | ---------------------------------------------------------------- |
-| **Organization**            | Org Admin                  | **Org settings → Budgets & alerts → Per-message spending limit** |
+| **Organization**            | Org Admin                  | **Org settings → Budgets & limits → Per-message spending limit** |
 | **Project** (stricter only) | Project Admin or Org Admin | The project's **Budget** tab                                     |
 
 The lower of the two applies. When a message is refused, the notice says it isn't a budget problem, names the limit, and points to what helps: compact the conversation, or start a new one. When a **project** limit refused it, the notice also offers **Request a higher limit**, which an Org Admin can approve.

@@ -151,7 +151,7 @@ Connecting an integration at Organization or Project scope makes it _available_;
 
 <Steps>
 	<Step title="Open the project's Tools tab">
-		Open the project and go to the **Tools** tab.
+		Open the project and go to **Project Setup › Integrations**.
 	</Step>
 	<Step title="Find it in the list">
 		Every integration connected for your organization is shown, with its server
@@ -211,7 +211,7 @@ The request and response payloads themselves are deliberately never stored. A to
 | "must not point to a private, loopback, link-local, or metadata address" | The URL is (or resolves to) an internal address                                                                                                    | Parlé only reaches MCP servers on the public internet — publish the server, or use a provider-hosted one                          |
 | "MCP server hostname could not be resolved"                              | Typo in the hostname, or the DNS record doesn't exist publicly                                                                                     | Re-check the URL                                                                                                                  |
 | "MCP server is not reachable" / "did not respond within the timeout"     | Server down, or blocking Parlé at its firewall                                                                                                     | Confirm the server is up and reachable from outside your network, then connect again                                              |
-| Connected fine, but the agent says it has no such tool                   | It isn't enabled on **this** project, you're in a personal conversation, or (User scope) nobody in the project has connected their own account yet | Enable it on the project's **Tools** tab; start the chat inside a project; connect from [My Integrations](/tools/my-integrations) |
+| Connected fine, but the agent says it has no such tool                   | It isn't enabled on **this** project, you're in a personal conversation, or (User scope) nobody in the project has connected their own account yet | Enable it on the project's **Project Setup › Integrations** view; start the chat inside a project; connect from [My Integrations](/tools/my-integrations) |
 | Tool list toggles are greyed out                                         | You're not an Org Admin                                                                                                                            | Ask an Org Admin to enable it — members can view but not change                                                                   |
 | A card shows **Reconnect required**                                      | The provider rejected the stored authorization (revoked, expired, or scopes changed)                                                               | Select **Reconnect** and approve again at the provider                                                                            |
 | A card shows **Reconnect recommended**                                   | The connection belongs to a deactivated member                                                                                                     | Reconnect it under a current admin's account                                                                                      |

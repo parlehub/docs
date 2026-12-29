@@ -69,7 +69,7 @@ Parlé accesses files using its **own application identity**, scoped to **only t
 
 <Steps>
 	<Step title="Enable SharePoint for your organization">
-		Org Admin, once. In Parlé, go to **Org settings → Files & search →
+		Org Admin, once. In Parlé, go to **Org settings → Knowledge & files →
 		SharePoint**, enter your **SharePoint host** (your SharePoint domain, e.g.
 		`contoso.sharepoint.com`), and click **Enable SharePoint**. Until this is
 		done, SharePoint will not appear as an option in any project's storage
@@ -214,7 +214,7 @@ To find the right site URL, open the channel in Teams → **Files** tab → **�
 | No **Sign in with Microsoft** button                                       | Domain not configured, or SSO disabled                                                                | Check the **email domain** and the **Enable** toggle in Org settings → Organization → Single sign-on                             |
 | Microsoft sign-in succeeds but Parlé rejects it                            | User's email domain does not match a configured organization, or no seats left                        | Confirm the domain and your available seats                                                                                      |
 | Microsoft sign-in unavailable                                              | Plan downgraded below Business                                                                        | Upgrade, or use email/password                                                                                                   |
-| **SharePoint** is not offered in a project's storage settings              | Not enabled for the org, or plan below Business                                                       | Enable it in **Org settings → Files & search → SharePoint**; confirm you are on the **Business** plan or above                   |
+| **SharePoint** is not offered in a project's storage settings              | Not enabled for the org, or plan below Business                                                       | Enable it in **Org settings → Knowledge & files → SharePoint**; confirm you are on the **Business** plan or above                   |
 | "SharePoint site not found — check the site URL"                           | You pasted a _folder_ or _library_ URL rather than the site's own address                             | Paste only the part up to and including `/sites/<name>`. Pick the library and folder in the next steps, using the folder browser |
 | "Parlé does not have access to this SharePoint site"                       | The site exists, but has not been granted to Parlé yet — expected the first time you connect any site | Click **Grant Parlé access** on the error, or send the link it gives you to a SharePoint/Global Administrator                    |
 | SharePoint connection fails verification                                   | Site not yet granted to Parlé                                                                         | Complete the per-site grant for that exact site                                                                                  |

@@ -1,19 +1,21 @@
 ---
 title: "Audit Log: Append-Only Record of Sensitive Actions"
 sidebarTitle: "Audit Log"
-description: "Parlé records sensitive actions in an append-only audit log. Org Admins on the Business plan and above can read, filter and export their organization's entries from Org settings → Audit log."
+description: "Parlé records sensitive actions in an append-only audit log. Org Admins on the Business plan and above can read, filter and export their organization's entries from Org settings → Records & export."
 ---
 
 Regulated practices — law firms, accounting firms, and consulting practices working under client data agreements — need to demonstrate not just that access controls exist, but that those controls were actually enforced. Parlé writes every sensitive action across your organization to an append-only audit log, and rejects ordinary attempts to edit or delete an entry.
 
 ## Reading the log
 
-Org Admins can read their organization's audit log in **Org settings → Audit log**.
+Org Admins can read their organization's audit log in **Org settings → Records & export**, in the **Audit log** section.
 
 <Info>
 	**Plan requirement.** Reading and exporting the audit log is available on the
 	Business plan and above, and only to Org Admins. On other plans the **Audit
-	log** tab shows an upgrade prompt. Parlé records the same actions on every
+	log** section shows an upgrade prompt, unless your organization had the
+	audit log before and moved to a plan without it (see [After a
+	downgrade](#after-a-downgrade)). Parlé records the same actions on every
 	plan, and nothing already recorded is removed if a plan changes, so a
 	later upgrade shows the full history.
 </Info>
@@ -52,6 +54,16 @@ Opening the audit log and exporting it are themselves written to the audit log, 
 - **Who.** A member of your organization is named. An action Parlé itself carried out is shown as Parlé. A person who is not a member of your organization, including Parlé staff acting on a support request, is described rather than named, and their user id and IP address are withheld.
 - **What changed.** Where a setting changed, the entry lists the before and after values of a fixed set of safe fields. It never shows raw stored values, and never shows a credential.
 - **Retention.** Entries are kept indefinitely; there is no automatic deletion.
+
+## After a downgrade
+
+If your organization moves to a plan without the audit log, Org Admins can still read and export the entries recorded **while the organization had it**. The page, the CSV export and the JSON export show entries up to that point, with a notice that starts **"Showing entries up to …"**. The notice also says that Parlé keeps recording, and who can upgrade to see the newer entries.
+
+- **Parlé keeps recording** on every plan. Entries recorded after the downgrade are kept, but not shown until the organization is on a plan with the audit log again. Upgrading shows everything.
+- **The cut-off errs towards showing less.** Parlé checks which plan features each organization holds every 15 minutes, so up to 15 minutes of entries recorded just before the change may also be held back. Nothing recorded after it is shown.
+- **The CSV file name says `until-…`**, and the JSON export carries a note with the same date.
+- **Reading and exporting are still recorded** in the log, with the cut-off.
+- **An organization that never had the audit log**, or that left a plan with it before this was introduced (late December 2026), sees the upgrade prompt instead: Parlé has no record of when such an organization lost it.
 
 ## What the Audit Log Captures
 
@@ -95,7 +107,7 @@ The [Project IQ](/security/work-graph-permissions) writes to the audit log with 
 | read a transcript or notes on a meeting | A person reads content in the meeting page (one entry per reading, never the text) |
 | created a meeting series | A recurring meeting is brought in |
 | asked a meeting attendee to add the meeting's transcript or notes | A reminder is sent to a person |
-| accepted a suggestion to share their meeting with a project, turned down a suggestion to share their meeting with a project | The meeting's owner decides |
+| shared their meeting with a project, declined to share their meeting with a project | The meeting's owner decides on a meeting to share |
 | mentioned meetings in a message | A message names meetings with @ (a count only) |
 | suggested decisions or action items from a meeting's transcript or notes | A suggestion run writes results |
 | asked for items to be forgotten from Project IQ, finished forgetting items from Project IQ | A forget is requested and completed |
@@ -140,4 +152,4 @@ In practice this means a compromised Org Admin account cannot scrub activity fro
 	record can never be changed by anyone under any circumstances.
 </Warning>
 
-If a client or regulator asks for evidence of your AI usage controls, an Org Admin can export the relevant window from **Org settings → Audit log**. The view and export are available on the Business plan and above.
+If a client or regulator asks for evidence of your AI usage controls, an Org Admin can export the relevant window from **Org settings → Records & export**. The view and export are available on the Business plan and above.
