@@ -48,7 +48,8 @@
               "projects/conversations",
               "projects/shared-context",
               "projects/file-tools",
-              "projects/file-search"
+              "projects/file-search",
+              "projects/new-project-view"
             ]
           },
           {
