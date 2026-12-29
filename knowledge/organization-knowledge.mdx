@@ -17,8 +17,8 @@ There are two ways to get documents in, and they are not equal:
 		edits in. **This is the intended route.** Editing a policy at source is what
 		updates the answers, so there is no second copy to go stale.
 	</Card>
-	<Card title="Publish a document by hand" icon="upload">
-		Upload the file to Parlé. The fallback for firms with no such library, or
+	<Card title="Upload documents by hand" icon="upload">
+		Upload the files to Parlé. The fallback for firms with no such library, or
 		for a one-off document that lives nowhere else.
 	</Card>
 </CardGroup>
@@ -56,17 +56,17 @@ You tell Parlé where your document library lives. Parlé checks it can read tha
 **Connecting does not move or change anything. Parlé only ever reads.**
 
 <Steps>
-  <Step title="Open the Knowledge tab">
-    Go to **Org settings → Knowledge & files**. **Connected library** is the first card on the page.
+  <Step title="Open Knowledge & files">
+    Go to **Org settings → Knowledge & files**, find **Knowledge sources**, and select **Connect library**.
   </Step>
   <Step title="Choose the provider">
-    **SharePoint** or **Google Drive**. Only providers your organization has already switched on for file storage can be connected; if the card tells you it cannot be bound, that is why.
+    **SharePoint** or **Google Drive**. Only providers your organization has already switched on for file storage can be connected.
   </Step>
   <Step title="Enter the location">
-    A small piece of JSON identifying the site or folder:
+    For Google Drive, you can choose the folder in Google's own chooser. Otherwise, enter a small piece of JSON identifying the site or folder:
 
     - SharePoint — `{"tenantId":"…","siteId":"…","rootFolder":"Policies"}`
-    - Google Drive — `{"driveId":"…","rootFolderId":"…"}`
+    - Google Drive — `{"rootFolderId":"…"}`
 
   </Step>
   <Step title="Read the trust note">
@@ -92,7 +92,7 @@ This is the real consequence of connecting, and it is why the screen states it b
 
 ### Keeping an eye on it
 
-Once connected, the card shows **when the library was last checked**.
+Once connected, the library is listed under **Knowledge sources** with **when it was last scanned** and when the next scan is due.
 
 If Parlé stops being able to read it — permissions changed, the site moved, a token expired — the card says so plainly:
 
@@ -102,72 +102,80 @@ That behavior is deliberate: the corpus keeps answering from its last good index
 
 ### Disconnecting
 
-**Disconnect** stops Parlé checking that library for changes. Documents already indexed from it **stay searchable** — if you want them gone, retire or delete them individually (Part 3).
+**Delete**, on the library's row, disconnects it **and deletes everything Parlé indexed from it**, so its documents can no longer be quoted. Your files in SharePoint or Google Drive are not touched, and you can connect the library again. To stop it being quoted but keep the index, switch it off instead (Part 4).
 
-## Part 2 — Publish a document by hand
+## Part 2 — Upload documents by hand
 
 Use this when there is no library to point at, or for a document that only exists as a file.
 
+<video
+	controls
+	muted
+	playsInline
+	preload="metadata"
+	poster="/videos/add-organization-knowledge.png"
+	className="w-full aspect-video rounded-xl"
+	src="/videos/add-organization-knowledge.mp4"
+	aria-label="How to add your organization's documents (23 seconds, no sound). The same steps are written below."
+></video>
+
 <Steps>
-	<Step title="Open the publish form">
-		In **Org settings → Knowledge & files**, go to **Publish a document**.
+	<Step title="Open Knowledge & files">
+		Go to **Org settings → Knowledge & files** and find **Knowledge sources**.
 	</Step>
-	<Step title="Name it the way people name it">
-		This is what the assistant **cites**, so make it the name people actually
-		use. "Travel & expenses policy", not "TE-POL-2026-v3-FINAL".
+	<Step title="Upload your documents">
+		Select **Upload files**. Choose a knowledge source to add them to, or **New
+		source…** and give it a name. Choose your files, then select **Upload**.
 	</Step>
-	<Step title="Add a description (optional)">
-		A short note on what the document covers.
+	<Step title="Check they're searchable">
+		Select **Files** on the source. When a document says **Searchable**, Parlé can
+		use it.
 	</Step>
-	<Step title="Set Effective from (optional)">
-		When this version starts applying. Leave blank for today. This is a
-		different fact from when you uploaded it, which is why Parlé tracks it
-		separately from your storage provider's version history.
-	</Step>
-	<Step title="Pick the file and publish">Select **Publish**.</Step>
 </Steps>
 
-### What you can publish
+Name each file the way people name the document: "Travel and expenses policy", not "TE-POL-2026-v3-FINAL". The file's name is what the assistant **cites**.
 
-PDF, Word, PowerPoint, Markdown, plain text, CSV, JSON, HTML, XML and YAML. Parlé extracts the text for you.
+You can also select **Add text** to type or paste a document instead.
+
+### What you can upload
+
+PDF, Word, PowerPoint, Excel, Markdown, plain text, CSV, JSON, HTML, XML and YAML: up to 10 files at a time, 20 MB each. Parlé extracts the text for you.
 
 <Warning>
 	**Scanned documents with no text layer cannot be indexed.** A photographed or
-	scanned PDF is an image as far as the file is concerned. If you publish one it
-	will end up in the **Can't be indexed** state — that is a statement about the
-	file, not a failure to retry. Run it through OCR first, or publish a
-	text-bearing version.
+	scanned PDF is an image as far as the file is concerned. It ends up in the
+	**Can't be indexed** state. Run it through OCR first, or upload a version with
+	text.
 </Warning>
 
-## Part 3 — Versions, retiring and removing
+## Part 3 — Updating, retiring and removing
 
-### Publishing an update
+These are on each document. Select **Files** on its source to see them.
 
-**Publish again under the same name.** Parlé creates a new version and retires the previous one automatically. You do not need to remove the old one first — the form tells you it is about to do this when it recognizes the name.
+### Updating a document
+
+Select **Replace** and choose the new file, or upload a file with the same name to the same source. Parlé creates a new version. The previous one goes on answering until the new one is searchable.
 
 ### The states a document can be in
 
-| State                          | What it means                                                                                                   |
-| ------------------------------ | --------------------------------------------------------------------------------------------------------------- |
-| **Indexing…**                  | Being prepared for search. Normal for a freshly published document, and it is not answerable yet.               |
-| **Searchable · N passages**    | Done. It can be quoted, and `N` is roughly how many separately citable chunks it produced.                      |
-| **Indexing failed — retrying** | A transient problem. Parlé is retrying; no action needed unless it persists.                                    |
-| **Can't be indexed**           | Terminal. No text could be extracted — almost always a scanned document. It will never become searchable as-is. |
-| **Retired — not quotable**     | Superseded or retired. Out of the index and out of circulation.                                                 |
+| State | What it means |
+| --- | --- |
+| **Indexing…** | Being prepared for search. Normal for a new document. |
+| **Waiting to be indexed** | Your organization has reached its indexing allowance for now. It continues by itself. |
+| **Searchable · N passages** | Done. It can be quoted. |
+| **Partially indexed · N passages** | Some of it can be quoted. |
+| **Indexing failed** | Something went wrong. Replace the file to try again. |
+| **Can't be indexed** | No text could be extracted, almost always because it is a scan. |
+| **Replaced — not quotable** | An earlier version. |
 
-### Retire vs Remove
+### Retire or remove
 
-Both are on each document in **Published documents**, and they are different:
-
-- **Retire** — the document stops being searchable. Its passages come out of the index, so **it can no longer be quoted by anyone**. The record of it remains. This is what you want for a policy you have rescinded.
-- **Remove** — deletes the document and its index outright, permanently.
-
-**Retiring is real, not cosmetic.** A retired policy is not merely labelled as old or hidden from a list — it genuinely cannot be retrieved. That is the guarantee the whole feature rests on, and it is why an assistant answer can be trusted not to quote something your firm has withdrawn.
+- **Retire**: the document can no longer be quoted by anyone, but it stays listed so you can see what was withdrawn. Use this for a policy you have rescinded.
+- **Remove**: permanently deletes every version of the document and its index.
 
 <Note>
-	If an old conversation contains a citation to a document that has since been
-	retired, that citation renders as `[document unavailable]` rather than opening
-	anything. The guarantee arrives late, but it arrives.
+	If an old conversation cites a document that has since been retired or removed,
+	the citation shows as `[document unavailable]` instead of opening anything.
 </Note>
 
 ## Part 4 — Switching a knowledge source off
@@ -221,9 +229,9 @@ The **Organization knowledge in conversations** switch at the top of the Knowled
 
 ### Per-project override
 
-A **Project Admin** can opt their own project out — or in — from the project's **Tools & knowledge** panel, whatever the organization default happens to be. The row is called **Organisation knowledge**, and it carries a `Default` badge when the project is simply following the organization setting rather than overriding it.
+A **Project Admin** can add or remove each source for their own project, whatever the organization default is. Go to **Project Setup → Knowledge & files** and find **Shared knowledge**. A source that is simply following the organization's setting is marked **Default**.
 
-A project that has opted out gets nothing from the corpus: the assistant is not offered the documents and cannot reach them.
+A source removed from a project is not used there: the assistant is not offered its documents and cannot reach them.
 
 ## Part 6 — What people see in a conversation
 
@@ -249,11 +257,11 @@ See [Asking About Your Organization](/knowledge/asking-about-your-org) for what 
 | Symptom                                                | What's happening                                                                                                                                                                                        |
 | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | A document sits on **Indexing…**                       | Indexing runs in the background and is not instant. Give a large PDF a few minutes.                                                                                                                     |
-| **Can't be indexed**                                   | The file has no text layer — almost certainly a scan. OCR it and publish again.                                                                                                                         |
-| The assistant does not use a document you published    | Check its state is **Searchable**, that its source is switched on, that **Organization knowledge in conversations** is on, and that the project has not opted out in **Tools & knowledge**.            |
+| **Can't be indexed**                                   | The file has no text layer — almost certainly a scan. OCR it and upload it again.                                                                                                                         |
+| The assistant does not use a document you uploaded    | Check its state is **Searchable**, that its source is switched on, that **Organization knowledge in conversations** is on, and that the project has not removed it in **Project Setup → Knowledge & files**.            |
 | A document says **Not indexed while this source is off** | Its source is switched off, so nothing in it is sent for indexing. Switch the source on and it is indexed again.                                                                                    |
 | You can't add files to a source                        | The source is switched off. Switch it on to add or change its content.                                                                                                                                  |
-| The assistant quotes an old policy                     | Check the new version actually published (same name creates a new version and retires the old). If the corpus is source-connected, check the **last checked** time and whether the library is readable. |
+| The assistant quotes an old policy                     | Check the new version is **Searchable** (the old one answers until then). For a connected library, check when it was **last scanned** and whether the library is readable. |
 | **This library can't be read right now**               | Parlé has lost access to the connected location. Check the folder still exists and the permissions are intact. Answers continue from the last good index meanwhile.                                     |
-| The **Connected library** card says it cannot be bound | The provider is not switched on for your organization under file storage yet.                                                                                                                           |
+| A library cannot be connected | The provider is not switched on for your organization under file storage yet.                                                                                                                           |
 | A citation shows **[document unavailable]**            | The cited document has been retired or removed since that message was written. Working as intended.                                                                                                     |
