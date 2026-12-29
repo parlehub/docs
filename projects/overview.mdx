@@ -22,9 +22,20 @@ Creating one takes under a minute. The parts that make it genuinely useful — m
 
 ## Creating a project
 
+<video
+	controls
+	muted
+	playsInline
+	preload="metadata"
+	poster="/videos/create-a-project.png"
+	className="w-full aspect-video rounded-xl"
+	src="/videos/create-a-project.mp4"
+	aria-label="How to create a project (39 seconds, no sound). The same steps are written below."
+></video>
+
 <Steps>
   <Step title="Open the New project form">
-    Go to **Projects** and select **New project** (top right).
+    Go to **Projects** and select **New project** (top right). If your plan includes project templates, you choose how the project starts first; **Blank** is always there.
   </Step>
   <Step title="Name and describe it">
     - **Name** — required, e.g. `Q3 Research`. Shown on the project card and everywhere the project is referenced.
@@ -35,11 +46,15 @@ Creating one takes under a minute. The parts that make it genuinely useful — m
   <Step title="Choose visibility">
     - **Public** — anyone in your organization can open this project. Members are still used to decide who is a Project Admin.
     - **Private** — only people you add as members can open it. Use this for client-confidential or sensitive work.
+
+    You can make a public project private later, but not the other way round.
   </Step>
-  <Step title="Set a budget">
+  <Step title="Set a budget (optional)">
+    Open **Budget and models** on the form.
+
     - **Budget currency** — the currency this project's spending caps are stated in: USD, CAD, EUR or GBP. Pick the one you report this work in — **it is fixed once the project records any spend.**
     - **Cap period** — whether the amount below is a limit for **Every month** (spending resets on the 1st) or a **Total, for the life of the project**. Monthly is the default.
-    - **Monthly cap** / **Total cap** — how much the project may spend over that period, in the currency above. **Set 0 for no limit** — spend is still tracked, and the project is created with no cap at all. (On the **Budgets & limits** tab afterwards, a cap is switched on or off with a tick rather than by typing 0, so a ticked cap there needs an amount above zero.)
+    - **Monthly cap** / **Total cap** — how much the project may spend over that period, in the currency above. **Set 0 for no limit** — spend is still tracked, and the project is created with no cap at all. (On the **Budgets & limits** tab afterwards, a cap is switched on or off rather than set to 0, so a cap that is on needs an amount above zero.)
 
     <Note>
       The **Budget currency** you pick here is saved together with the cap. A project created with the amount at 0 has no cap to attach it to, so it starts in **USD** whatever you picked. To use another currency, open the project's **Budgets & limits** tab and set it there **before the project records any spend** — after that it is fixed.
@@ -48,14 +63,14 @@ Creating one takes under a minute. The parts that make it genuinely useful — m
     You can change the amount later, and add the other cap, from the project's **Budgets & limits** tab. See [Budgets](/cost/budgets).
 
   </Step>
-  <Step title="Choose available models">
-    Every model your organization has enabled is ticked by default. Untick any you want to **block** for this project, for example to keep an expensive model off a high-volume project. This section only appears if your organization has models connected. After creation, blocked models and any other rules for this project live in its [model policy](/models/model-policy), on the **Budgets & limits** tab.
-  </Step>
-  <Step title="Choose storage">
-    **Parlé Cloud Storage** needs no setup and is the default. If your organization has connected SharePoint or Google Drive, you can point the project at it after creation.
+  <Step title="Choose available models (optional)">
+    Still under **Budget and models**: every model your organization has enabled is ticked by default. Untick any you want to **block** for this project, for example to keep an expensive model off a high-volume project. This section only appears if your organization has models connected. After creation, blocked models and any other rules for this project live in its [model policy](/models/model-policy), in **Project Setup → Agents & models**.
   </Step>
   <Step title="Create the project">
-    You land in the project's workspace, already added as its **Project Admin**.
+    Select **Create project**. The project exists from here on, and you are its **Project Admin**.
+  </Step>
+  <Step title="Add files and a statement of work, or skip">
+    Two optional steps follow: where the project's files live, and its statement of work. Select **Skip for now** on either and do it later. Then select **Go to project**.
   </Step>
 </Steps>
 
