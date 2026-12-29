@@ -1,0 +1,28 @@
+name: How-to videos
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: videos-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  keep-videos:
+    name: No how-to video goes missing
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # The merge of the pull request into main: its first parent is main as it is now.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Compare the videos on the pages with main
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: bash .github/scripts/check-videos.sh HEAD^1 HEAD

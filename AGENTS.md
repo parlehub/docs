@@ -39,6 +39,15 @@ Describe only what ships, and verify each claim against the product before writi
 - Do not describe staff-only tooling (the platform administrators' audit viewer, any staff-run export). Customer docs cover customer features only.
 - The product name is Parlé (precomposed é); keep `parlehub.com`, `app.parlehub.com` and other URLs as they are.
 
+## How-to videos
+
+Some pages show a short, silent `<video>` directly above the written steps. The files are in `videos/`.
+
+- Keep every `<video>` when you edit, move or rewrite a page, and when you settle a merge conflict.
+- If you change a step a video shows, keep the video and add this line to the pull request description, so a person knows to film it again: `Video to refresh: <file>.mp4`.
+- To take a video away on purpose, add this line instead: `Video removed: <file>.mp4`. Without it the "How-to videos" check fails.
+- Videos are recorded with the `docs-video` skill in the Locutus repo. Never replace one by hand.
+
 ## Content boundaries
 
 {/* Define what should and shouldn't be documented */}
