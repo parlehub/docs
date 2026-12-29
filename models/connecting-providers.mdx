@@ -64,8 +64,19 @@ To turn these features back on, an Org Admin switches model access to **Our keys
 
 Only **Org Admins** can add, rotate, remove, or test a provider key.
 
+<video
+	controls
+	muted
+	playsInline
+	preload="metadata"
+	poster="/videos/connect-a-model.png"
+	className="w-full aspect-video rounded-xl"
+	src="/videos/connect-a-model.mp4"
+	aria-label="How to connect a model provider and choose its models (25 seconds, no sound). The same steps are written below."
+></video>
+
 <Steps>
-	<Step title="Open the Models tab">
+	<Step title="Open Agents & models">
 		Go to **Org settings → Agents & models**. Each provider has its own card.
 	</Step>
 	<Step title="Paste your API key">
@@ -81,6 +92,11 @@ Only **Org Admins** can add, rotate, remove, or test a provider key.
 		If this provider bills you in a currency other than US dollars, say so now —
 		before any rates or spend are recorded. See [Setting your quote
 		currency](#setting-your-quote-currency) below.
+	</Step>
+	<Step title="Choose the models">
+		Under **Available models**, switch on the models your teams can use, then
+		select **Save**. See [Enabling models and setting a
+		default](#enabling-models-and-setting-a-default).
 	</Step>
 </Steps>
 
@@ -225,14 +241,17 @@ Connecting a key does not automatically make every model from that provider avai
 		On a **Connected** provider card, each row shows the model's name, context
 		window size, and whether it supports tools and vision.
 	</Step>
-	<Step title="Tick the models you want and save">Select **Save models**.</Step>
+	<Step title="Enable the models you want and save">
+		Select **Enable** beside each model, then **Save**.
+	</Step>
 	<Step title="Optionally turn on Auto-allow new models">
 		When the provider releases a new model, it is enabled automatically instead
 		of waiting for an admin to opt in.
 	</Step>
 	<Step title="Set the organization default">
-		Next to any enabled model, select **Set default**. The first model you
-		enable becomes the default automatically; you can change it at any time.
+		In the **Default model** card, choose a model and select **Save**. The first
+		model you enable becomes the default automatically; you can change it at any
+		time.
 	</Step>
 </Steps>
 
