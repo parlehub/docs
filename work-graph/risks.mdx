@@ -7,6 +7,13 @@ description: "Record what could get in the way of a project, who owns each risk 
 A **risk** is something that could get in the way of a project: a supplier that might deliver late, a person who might not be free, a cost that might rise. Risks live in the project's **Project IQ** tab, under **Risks**, beside its decisions and action items.
 
 <Note>
+	Risks are part of the **new project view**, which is in preview. You see them
+	when your organization has the preview and you have chosen the new project
+	view (in your preferences, or from the invitation on a project). In the
+	classic project view there is no Risks view.
+</Note>
+
+<Note>
 	Risks are recorded by people. Parlé never creates a risk from a meeting or a
 	conversation, and an agent can read the project's risks but cannot add or
 	change one.
@@ -21,6 +28,10 @@ A **risk** is something that could get in the way of a project: a supplier that 
 5. Choose **Record risk**.
 
 Anyone on the project's member list can record, edit and delete a risk. If saving fails, the dialog keeps what you typed and says why, and nothing is saved.
+
+## Edit a risk
+
+Open a risk and choose **Edit** to change what it says, its **severity**, its **owner** or its **review by** date. Leave the date empty to remove it. If the owner is someone outside Parlé, they stay the owner unless you choose someone else. If saving fails, the dialog keeps your changes and says why, and nothing is changed.
 
 ## Status
 
@@ -42,7 +53,7 @@ The decision or action must be in the same project. You only see the links to re
 The filters at the top of the list show:
 
 - **Open**: risks that are Open or Mitigating (the default).
-- **Mine**: risks you own.
+- **Mine**: open risks you own. Risks of yours that are closed or accepted are under **All**.
 - **Past review date**: open risks whose review by date has passed, in the project's time zone.
 - **All**: every risk, closed and accepted ones too.
 
