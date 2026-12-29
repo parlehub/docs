@@ -16,10 +16,9 @@ A project's budget is **two independent caps**, stated in the project's own **bu
 You can switch on either, both, or neither, and each has its own amount. Neither implies the other: a monthly cap alone paces spend with no ceiling on the total, and a lifetime cap alone bounds the total with no pacing. **Reaching either one blocks new messages.**
 
 <Warning>
-	Only **Org Admins** can set, switch on, switch off or change a cap, or choose
+	Only **Org Admins** and **Business Admins** can set, switch on, switch off or change a cap, or choose
 	the budget currency. Project Admins and members see the caps and the spend
-	against them, read-only, under the line _"Read-only — only an organization
-	admin can change the budget."_
+	against them, read-only, under the line _"Read-only — only an Org Admin or a Business Admin can change the budget."_
 </Warning>
 
 ## The Budgets & limits tab
@@ -43,7 +42,7 @@ The **Budgets & limits** tab on a project shows what the project has actually sp
 
 <Steps>
 	<Step title="Open the Budgets & limits tab">
-		Navigate to the project and select **Budgets & limits**. Org Admins see a **Set
+		Navigate to the project and select **Budgets & limits**. Org Admins and Business Admins see a **Set
 		spending caps** panel.
 	</Step>
 	<Step title="Choose the Budget currency">
@@ -97,11 +96,11 @@ A lifetime cap reads the same way without the monthly reset sentence. The **Budg
 
 Anyone on the project — including a Project Admin — can select **Request a higher limit**, in the blocked conversation or on the **Budgets & limits** tab, and add a short note explaining why. The request quotes the caps currently in force, in the project's own currency.
 
-An Org Admin answers it from **Waiting for you** at the top of the sidebar (its **Requests** tab lists requests only): they choose **Which cap** to raise (**Monthly** or **Lifetime**), enter a **New limit (GBP)** in the project's budget currency, and select **Approve & apply** — or reject it with a reason. An approval only raises a cap that is already switched on; switching a cap on or off is done on the **Budgets & limits** tab. Both the request and its outcome are recorded in the audit log.
+An Org Admin or Business Admin answers it from **Waiting for you** at the top of the sidebar (its **Requests** tab lists requests only): they choose **Which cap** to raise (**Monthly** or **Lifetime**), enter a **New limit (GBP)** in the project's budget currency, and select **Approve & apply** — or reject it with a reason. An approval only raises a cap that is already switched on; switching a cap on or off is done on the **Budgets & limits** tab. Both the request and its outcome are recorded in the audit log.
 
 <Tip>
 	Set caps slightly above your expected engagement cost to avoid mid-project
-	interruptions. Raising one later is quick, but it does need an Org Admin to be
+	interruptions. Raising one later is quick, but it does need an Org Admin or Business Admin to be
 	available.
 </Tip>
 
@@ -125,7 +124,7 @@ Project caps do not operate in isolation. Each of these can independently stop a
 
 <CardGroup cols={3}>
   <Card title="Project Caps" icon="folder" href="/projects/overview">
-    Monthly and lifetime, scoped to a single project, in the project's budget currency. Set by an Org Admin.
+    Monthly and lifetime, scoped to a single project, in the project's budget currency. Set by an Org Admin or Business Admin.
   </Card>
 
 <Card title="Personal Budget" icon="user" href="/admin/managing-members">
