@@ -51,7 +51,10 @@
               "projects/clients-and-departments",
               "projects/shared-context",
               "projects/file-tools",
-              "projects/file-search"
+              "projects/file-search",
+              "projects/agents",
+              "projects/presentations",
+              "projects/automations"
             ]
           },
           {
