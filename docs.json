@@ -54,7 +54,10 @@
               "projects/file-search",
               "projects/agents",
               "projects/presentations",
-              "projects/automations"
+              "projects/automations",
+              "projects/plan",
+              "projects/research-tasks",
+              "projects/live-artifacts"
             ]
           },
           {
@@ -136,6 +139,7 @@
             "pages": [
               "admin/organization-setup",
               "admin/managing-members",
+              "admin/brand-kit",
               "admin/org-caps",
               "admin/data-export",
               "admin/work-graph-data-controls",

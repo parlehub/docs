@@ -51,6 +51,50 @@ A card that supports more than one scope asks **who this connection is for** whe
 
 Confluence, Linear, Miro, Notion and Productive offer all three. Fathom, Fireflies and Otter offer **User** only: a meeting recording belongs to the person who made it, so each member connects their own account and these can't be shared organization-wide or project-wide. Custom MCP Tool offers Organization and Project. A card only ever offers the scopes it declares support for.
 
+## Connect Jira, start to finish
+
+This example connects Jira for the whole organization, then turns it on for one project. Other cards work the same way.
+
+<video
+	controls
+	muted
+	playsInline
+	preload="metadata"
+	poster="/videos/connect-an-integration.png"
+	className="w-full aspect-video rounded-xl"
+	src="/videos/connect-an-integration.mp4"
+	aria-label="How to connect an integration (44 seconds, no sound). The same steps are written below."
+></video>
+
+<Steps>
+	<Step title="Open the gallery">
+		As an Org Admin, go to **Org settings → Integrations** and select **Add
+		integration**.
+	</Step>
+	<Step title="Choose a card">
+		Select **Jira**. Check what it gives your agents and what it will ask for,
+		then select **Add**.
+	</Step>
+	<Step title="Choose who it is for">
+		Choose **Organization** for one shared connection. See [Choosing a
+		scope](/tools/integration-scopes) before you decide: everyone in a project
+		that uses it can see what it returns. Select **Connect**.
+	</Step>
+	<Step title="Approve access">
+		On the new card, select **Connect** and approve access at Jira. You come
+		back to Parlé, and the card says **Connected**.
+	</Step>
+	<Step title="Turn it on for a project">
+		In the project, a Project Admin opens **Project Setup → Integrations**,
+		turns Jira on and selects **Save**.
+	</Step>
+	<Step title="Ask">
+		In a conversation, ask about an issue. Parlé looks it up in Jira.
+	</Step>
+</Steps>
+
+The parts below explain each step in more detail.
+
 ## Part 1 — Connect an integration to your organization
 
 ### What happens
@@ -122,7 +166,7 @@ Choose the option that matches what the provider gives you. Every branded card (
     For an integration connected at **Organization** scope, Parlé holds one connection shared by every project it's enabled for — so the agent keeps working when nobody is online. A **Project** or **User** scoped integration instead keeps a separate connection per project or per member, each connected from that project's Tools tab or that member's My Integrations page. Whoever approved a given connection is recorded and shown on its card.
 
     1. Select **OAuth 2.0** in the connect form and select **Connect**. No credentials are entered at this point.
-    2. On the new card, select **Find settings automatically**. For a server that supports it, Parlé works out every setting from the URL alone — including registering an application with the provider on your behalf — and reports what it found. Every branded card's server resolves this way.
+    2. On a branded card, skip to step 4: Parlé already knows the settings. For a Custom MCP Tool, select **Find settings automatically** on the new card. For a server that supports it, Parlé works out every setting from the URL alone — including registering an application with the provider on your behalf — and reports what it found.
     3. If discovery only gets part-way, the manual form opens **pre-filled with whatever was found**. Fill in the rest from the application you registered with the provider:
        - **Authorization endpoint** and **Token endpoint** — from the provider's OAuth documentation.
        - **Client ID**, and **Client secret** if the provider issued one (leave blank for a public client).

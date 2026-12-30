@@ -1,0 +1,54 @@
+---
+title: "Live Artifacts: A Dashboard From Your Connected Tools"
+sidebarTitle: "Live artifacts"
+description: "Describe the dashboard you want. Parlé builds it from a connected tool such as Jira, and shows current data each time someone opens it."
+---
+
+A live artifact is a small dashboard for your project. It reads from a tool you have connected, such as Jira, so it shows current data instead of a copy that goes out of date.
+
+## Before you start
+
+- Live artifacts need a **Business Elite** or **Enterprise** plan.
+- Your organization must be able to use Parlé Managed models, and its credit wallet needs funds. See [Features that run only on Parlé Managed models](/models/connecting-providers#features-that-run-only-on-parle-managed-models).
+- The tool must be [connected](/tools/integrations) and switched on for the project, for the whole **Organization** or the **Project**. A connection that belongs to one person can't be used, because everyone shares the artifact.
+
+## Make a live artifact
+
+<video
+	controls
+	muted
+	playsInline
+	preload="metadata"
+	poster="/videos/make-a-live-artifact.png"
+	className="w-full aspect-video rounded-xl"
+	src="/videos/make-a-live-artifact.mp4"
+	aria-label="How to make a live artifact (26 seconds, no sound). The same steps are written below."
+></video>
+
+<Steps>
+	<Step title="Open Artifacts">
+		In your project, select **Artifacts**, then **New artifact**.
+	</Step>
+	<Step title="Describe it">
+		Say what it should show and which tool the data comes from. For example:
+		_Build a board from our Jira project AUR. Show the open risks and who owns
+		each issue._
+	</Step>
+	<Step title="Check the draft">
+		Parlé reads the data and builds a draft beside the conversation. To change
+		it, ask in the conversation. Compare a few figures with the tool itself
+		before you share it.
+	</Step>
+	<Step title="Publish">
+		Select **Publish**. Everyone who can open the project can then open the
+		artifact. Until you publish a change, they keep seeing the last published
+		version.
+	</Step>
+</Steps>
+
+## Good to know
+
+- **It only reads.** A live artifact can't change anything in the connected tool.
+- **It keeps itself current.** Opening it shows recent data, and says when that data was read. Opening it does not use an AI model.
+- **It can use your brand.** Your logo, colors and fonts come from your [brand kit](/admin/brand-kit).
+- **If the tool changes its data**, the artifact says so and offers **Repair**.
