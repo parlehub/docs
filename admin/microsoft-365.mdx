@@ -207,6 +207,14 @@ To find the right site URL, open the channel in Teams → **Files** tab → **�
 	client.
 </Info>
 
+## Teams messages sent by members
+
+Members who have connected their Microsoft 365 work account can nudge the owner of an overdue action with a Teams message sent **as themselves** (see [Send the nudge in Teams](/work-graph/project-views#send-the-nudge-in-teams)). Parlé drafts the message; the member reads and edits it and presses **Send**. It goes only to the action's owner, in a one-to-one chat inside your tenant.
+
+- **Permissions.** The first time a member sends one, Parlé asks Microsoft for two delegated Microsoft Graph permissions on top of their connection: `Chat.Create` (start a one-to-one chat) and `ChatMessage.Send` (send a message in it). They are never asked when someone connects, and Parlé does not read chats. Both can normally be granted by the member. If your tenant blocks user consent, the member is told an administrator must approve first: grant the two delegated permissions to the **Parle M365 Connection** enterprise application in the Microsoft Entra admin center (**Enterprise applications → Parle M365 Connection → Permissions → Grant admin consent**).
+- **Switching it off.** In **Organization settings → Integrations**, the Microsoft 365 work account's card has **Allow people to send Teams messages as themselves**. It is on by default. Turning it off stops new Teams messages at once; members then see the reason and can copy a draft to send themselves. Messages already sent stay in Teams, and members' permissions are not removed. Only someone who manages your organization's integrations can change it, and each change is recorded in the audit log.
+- **Plan.** The feature needs a plan that includes Project IQ and integrations.
+
 ## Troubleshooting
 
 | Symptom                                                                    | Likely cause                                                                                          | Fix                                                                                                                              |

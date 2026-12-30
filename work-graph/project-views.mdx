@@ -143,6 +143,44 @@ If the person who owned an action item (or took a decision) was an outside conta
 
 See [Meetings](/work-graph/meetings) for adding and editing decisions and action items on a meeting's own page.
 
+### Nudge the owner of an overdue action
+
+<Note>
+	Nudge is part of the new project view, which is currently a **Preview**. It
+	appears only while that Preview is on for you, on a plan that includes Project IQ.
+</Note>
+
+When an action is overdue and **someone else** owns it, its row in **Project IQ › Tasks** shows **Nudge**. Select it to tell the owner. Nothing about the action changes.
+
+- **What the owner sees.** A notification in their bell with your name, such as "Sam nudged you about an overdue action", which opens the action. It also appears, with the action's title, in their [Waiting for you](/waiting-for-you) list until they open it or the action is done, and in their daily digest if they use one. The title and project name show only while the owner can still open the action; if they lose access, the digest says only that someone nudged them.
+- **Once a day.** You can nudge a given action once in 24 hours. After that the button is disabled and reads "You already nudged Priya today. You can nudge again tomorrow." If Parlé cannot record the nudge, it is not sent and you see "Could not send. Try again."
+- **Owners outside Parlé.** If the owner has no Parlé account, such as a meeting attendee or an outside contact, the row reads **Owner has no Parlé account** and offers **Copy a reminder**. That copies a reminder message for you to send yourself. Parlé sends nothing.
+- **Who can be nudged.** Only an owner who is a member of the project and can open that action. If the owner has left the organization or the project, or cannot open the action, the button is disabled and reads "Priya cannot open this action." You cannot nudge yourself.
+- **Muting.** The owner can turn these off in their notification preferences under **Someone nudged you about an overdue action**. You still see **Nudge sent**, but nothing reaches them.
+
+#### Send the nudge in Teams
+
+If your organization uses Microsoft 365 and you have connected your Microsoft 365 work account in **My connections**, the row also offers **Send in Teams**. It sends the owner a Teams message **from you**, in your one-to-one chat with them.
+
+<Steps>
+  <Step title="Select Send in Teams">
+    Parlé shows a short message it wrote for you from what you can already see: the owner's first name, the action, when it was due, the project and your name. It does not use AI to write it.
+  </Step>
+  <Step title="Read it and change anything you like">
+    The whole message is in front of you and you can edit every word. It can be up to 2,000 characters. Parlé adds nothing to it: no links, mentions or formatting.
+  </Step>
+  <Step title="Select Send">
+    The first time, you are asked to **Allow Parlé to send Teams messages as you**, and Microsoft asks you to agree. Your draft is kept while you do, and opens again when you come back. When it is sent, the row reads **Sent in Teams**.
+  </Step>
+</Steps>
+
+- **Only to the owner, only what you approved.** Parlé works out the recipient itself, from the action's owner. The message goes only to that person, only inside your organization's Microsoft 365, and only when you press **Send**. Parlé never sends a Teams message on its own and does not read your chats.
+- **It counts as your nudge for the day.** A Teams message and an in-app nudge share the same once-a-day limit for an action. A Teams message does not also put a notification in the owner's bell.
+- **If it cannot be sent.** Your draft stays open with the reason, for example "Microsoft didn't accept the message, so nothing was sent." If the owner can't be reached in Teams (for example, they don't sign in to Parlé with Microsoft), the row says so and you can use **Nudge** instead. If your permission expired or was removed, you are asked to allow it again. If Microsoft did not confirm whether the message arrived, check your chat with the owner before you send another.
+- **If your organization switched it off.** The row says "Your organization has switched off sending Teams messages from Parlé." and offers **Copy a draft**, so you can send it yourself. See [Teams messages sent by members](/admin/microsoft-365#teams-messages-sent-by-members).
+- **Plan.** Send in Teams needs a plan that includes Project IQ and integrations, as well as the new project view.
+
+
 ## Decisions
 
 **Project IQ › Decisions** is the project's **decision register**: decisions of record, newest first, 25 at a time.
