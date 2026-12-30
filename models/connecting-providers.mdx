@@ -39,18 +39,15 @@ For the same reason, these features have no model picker. Parlé chooses the mod
 
 ### What your organization needs
 
-An Org Admin sets how your organization gets model access in **Org settings → Agents & models**. To use research tasks or live artifacts, it must be set to one of these:
-
-- **Parlé credits only**
-- **Our keys first, Parlé credits as backup**: your conversations still use your own key wherever one is set. Parlé credits are used only for models you have no key for, and for research tasks and live artifacts.
+To use research tasks or live artifacts, **Parlé Managed** must be ticked under **Model providers** in **Org settings → Agents & models** (see [Choosing your providers](#choosing-your-providers)). You can tick your own providers as well: your conversations still use your own key wherever one is set, and Parlé credits are used only for models you have no key for, and for research tasks and live artifacts.
 
 The credit wallet (**Org settings → Budgets & limits**) also needs funds. Live artifacts also need the Business Elite plan or above. See [Plans & Billing](/plans-and-billing).
 
 ### If your organization uses only its own keys
 
-When model access is set to **Our own keys only**, Parlé does not run research tasks or live artifacts on your keys. It refuses them and tells you what to change:
+When **Parlé Managed** is not ticked, Parlé does not run research tasks or live artifacts on your keys. It refuses them and tells you what to change:
 
-> _"Research tasks run on Parlé-managed models billed to your credit wallet, and your organization uses only its own API keys. To use research tasks, an organization admin can switch to hybrid access in Organization settings and top up the credit wallet."_
+> _"Research tasks run on Parlé-managed models billed to your credit wallet, and your organization uses only its own API keys. To use research tasks, an organization admin can tick Parlé Managed under Model providers in Organization settings, and Budgets & limits there shows how to add Credits."_
 
 Live artifacts show the same kind of message. In practice:
 
@@ -58,7 +55,31 @@ Live artifacts show the same kind of message. In practice:
 - **You can't create a live artifact or keep building one.** The artifact builder's changes are refused.
 - **Nothing is deleted.** Existing research tasks and their results stay readable and can still be cancelled. Your artifacts are kept too.
 
-To turn these features back on, an Org Admin switches model access to **Our keys first, Parlé credits as backup** and tops up the credit wallet.
+To turn these features back on, an Org Admin ticks **Parlé Managed** and tops up the credit wallet.
+
+## Choosing your providers
+
+**Org settings → Agents & models** starts with **Model providers**, a list of checkboxes: **Anthropic**, **OpenAI**, **Google AI** and **Parlé Managed**, plus any other provider you have already set up, such as Microsoft Foundry. Tick the ones your organization will use, in any combination, then select **Save**. The guided setup asks the same question in its Models step. Nobody can send a message until at least one provider works.
+
+- Ticking a provider with no key shows where to enter it, a link to create one and which models your projects could use.
+- **Parlé Managed** needs no key. Its models are paid from your organization's credit wallet.
+
+<Tip>
+	If you have credit with a provider, create the key in the account that holds that credit.
+</Tip>
+
+### Switching a provider off
+
+Untick a provider and Parlé first tells you how many models your projects will lose, which agents are pinned to them and whether your default model is one of them. Agents used only in projects you cannot see are counted, not named. Pick another default if asked, then select **Save**.
+
+Once it is saved:
+
+- The provider's models leave every model list.
+- Nothing new can use it: chat, pinned agents, Auto, automations, research tasks and background work are refused with a message saying the provider is switched off and to ask an Org Admin.
+- Agents pinned to its models stop working until someone edits them or the provider is ticked again.
+- Your key and your model choices are kept. Tick it again and save: there is nothing to re-enter.
+
+Search indexing that runs on Parlé's own key is not affected.
 
 ## Connecting a Provider
 
@@ -77,7 +98,8 @@ Only **Org Admins** can add, rotate, remove, or test a provider key.
 
 <Steps>
 	<Step title="Open Agents & models">
-		Go to **Org settings → Agents & models**. Each provider has its own card.
+		Go to **Org settings → Agents & models**, tick the provider under **Model
+		providers**, and find its card below.
 	</Step>
 	<Step title="Paste your API key">
 		Find the provider's card and paste your key into the **API key** field. See
