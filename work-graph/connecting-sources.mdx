@@ -10,16 +10,51 @@ There are several ways to get work into a project. They all end in the same plac
 	**You'll need:** a plan that includes Project IQ (Business Elite or Enterprise by default) and to be on the project. Microsoft 365 sources also need an Org Admin to set up Microsoft 365 first. See [Connect Parlé to Microsoft 365](/admin/microsoft-365).
 </Note>
 
+## Bring in a Teams meeting, start to finish
+
+This example connects your own work account, then brings what was said in a meeting you organized into a project.
+
+<video
+	controls
+	muted
+	playsInline
+	preload="metadata"
+	poster="/videos/bring-in-a-teams-meeting.png"
+	className="w-full aspect-video rounded-xl"
+	src="/videos/bring-in-a-teams-meeting.mp4"
+	aria-label="How to bring a Teams meeting into a project (46 seconds, no sound). The same steps are written below."
+></video>
+
+<Steps>
+  <Step title="Connect your work account">
+    On your projects page, under **Connect your Microsoft 365 account**, select **Connect**. This opens **My connections**: select **Connect** on **Microsoft 365 work account** and approve access at Microsoft. You see this once an Org Admin has [switched on Project IQ](/admin/work-graph-data-controls).
+  </Step>
+  <Step title="Open the meeting">
+    In the project, select **Project IQ**, then **Meetings**, and open the meeting. If it isn't listed, select **Add meeting**.
+  </Step>
+  <Step title="Fetch the transcript">
+    Under **Transcript from Teams**, select **Fetch transcript from Teams**. Only the meeting's organizer or a co-organizer can.
+  </Step>
+  <Step title="Paste the Join link">
+    Paste the meeting's **Join link** from Teams or the Outlook invitation, then select **Fetch transcript**.
+  </Step>
+  <Step title="Wait for Teams">
+    Parlé collects it about ten minutes after the meeting ends. The transcript then appears on the meeting's page, for everyone on the project: select **Read** to open it.
+  </Step>
+</Steps>
+
+The parts below explain each way in, in more detail.
+
 ## Connect your Microsoft 365 work account
 
 Parlé reads Microsoft 365 with **your own** work account, so it can only reach what you can already open yourself.
 
 <Steps>
   <Step title="An Org Admin adds the work account integration">
-    In **Organization settings → Integrations**, an Org Admin adds the **Microsoft 365 work account** and approves Parlé for the Microsoft tenant. This is also the switch that allows members to connect.
+    In **Organization settings → Integrations**, the **Microsoft 365 work account** is added for you when an Org Admin switches on Project IQ; they can also add it by hand. An Org Admin then approves Parlé for the Microsoft tenant. This is also the switch that allows members to connect.
   </Step>
   <Step title="Connect your own account">
-    Open **My Integrations** and connect your Microsoft 365 work account. Before you confirm, Parlé lists in plain words every permission you grant, including calendar, meetings, transcripts, OneDrive and SharePoint files. It also tells you that mail and Teams chats are not read.
+    Open **Personal → My settings → My connections** and connect your Microsoft 365 work account. Before you confirm, Parlé lists in plain words every permission you grant, including calendar, meetings, transcripts, OneDrive and SharePoint files. It also tells you that mail and Teams chats are not read.
   </Step>
 </Steps>
 
@@ -61,7 +96,7 @@ The transcript appears with the meeting's other content as plain text with speak
 - **It must be the same meeting.** If the link names a Teams meeting at a different time, Parlé refuses it and nothing is shared.
 - **Recurring meetings.** A link for a later occurrence of a recurring meeting is refused today because the link names the series' times. Upload those transcripts instead.
 
-If a fetch can't finish, the section says why in one sentence, with the next step. Typical reasons are that Teams admin policy blocks apps from reading transcripts, transcription was off for the meeting, speaker names were off, or your work account needs reconnecting in **My Integrations**. In every case you can download the transcript from Teams and add it yourself.
+If a fetch can't finish, the section says why in one sentence, with the next step. Typical reasons are that Teams admin policy blocks apps from reading transcripts, transcription was off for the meeting, speaker names were off, or your work account needs reconnecting in **My connections**. In every case you can download the transcript from Teams and add it yourself.
 
 ### Invite the project's Parlé address
 

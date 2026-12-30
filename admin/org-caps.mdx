@@ -17,7 +17,7 @@ Every AI send in Parlé is checked before it is executed: the org-wide cap alway
 3. **Org-wide cap** — blocks any send by anyone in the org, in a project or in a personal conversation, once total org-level AI spend reaches the monthly ceiling. This is the ultimate backstop: no single project or user can push the org beyond the limit you set. If your plan carries a monthly ceiling of its own, the lower of the two applies.
 
 <Info>
-	Caps apply to model API call costs only — they do not affect your PParlé
+	Caps apply to model API call costs only — they do not affect your Parlé
 	subscription fees.
 </Info>
 
@@ -32,6 +32,42 @@ Every AI send in Parlé is checked before it is executed: the org-wide cap alway
 	Only project caps can be set in GBP, EUR or CAD. See [Currencies and Exchange
 	Rates](/cost/currencies#what-stays-in-us-dollars).
 </Note>
+
+## Set both limits, start to finish
+
+This sets a limit for the whole organization, a budget for each person, and a higher one for a single person.
+
+<video
+	controls
+	muted
+	playsInline
+	preload="metadata"
+	poster="/videos/set-organization-spending-limits.png"
+	className="w-full aspect-video rounded-xl"
+	src="/videos/set-organization-spending-limits.mp4"
+	aria-label="How to limit spending across your organization (30 seconds, no sound). The same steps are written below."
+></video>
+
+<Steps>
+	<Step title="Open Budgets & limits">
+		As an Org Admin, select **Org settings**, then **Budgets & limits**.
+	</Step>
+	<Step title="Cap the organization">
+		On the **Monthly spend cap** card, enter the most everyone together may spend
+		in a month, then select **Save**.
+	</Step>
+	<Step title="Set everyone's budget">
+		On the **Personal budget** card, enter the **Budget per person** for work
+		outside projects, then select **Save**.
+	</Step>
+	<Step title="Give one person more">
+		Select **People**, then that person's figure in the **Personal budget**
+		column. Enter their **Budget** and select **Save**. Everyone else keeps the
+		default.
+	</Step>
+</Steps>
+
+The parts below explain each limit in more detail.
 
 ## Setting the Org-Wide Cap
 
@@ -49,7 +85,7 @@ Every AI send in Parlé is checked before it is executed: the org-wide cap alway
 		above it. On a plan with no ceiling, leave the field blank for no cap.
 	</Step>
 	<Step title="Save">
-		Select **Save cap**. The limit is active immediately. The cap resets
+		Select **Save**. The limit is active immediately. The cap resets
 		automatically on the first of each calendar month, regardless of how much of
 		the period has elapsed.
 	</Step>
@@ -59,7 +95,7 @@ Every AI send in Parlé is checked before it is executed: the org-wide cap alway
 
 A personal budget is how much one person may spend on their own conversations, outside any project. There are two places to set it:
 
-- **The organization default** — go to **Org settings → Budgets & limits** and find the **Personal budget** card. Enter an amount in **Budget per person**, choose **Each month** or **Each week**, and select **Save changes**. This applies to everyone who does not have a budget of their own. The same card holds **Allow personal conversations**: turn it off and members can only work inside projects.
+- **The organization default** — go to **Org settings → Budgets & limits** and find the **Personal budget** card. Enter an amount in **Budget per person**, choose **Each month** or **Each week**, and select **Save**. This applies to everyone who does not have a budget of their own. The same card holds **Allow personal conversations**: turn it off and members can only work inside projects.
 - **One person's budget** — select **People** in the sidebar and, in the **Personal budget** column, select that person's figure (it reads **Default · …** until they have their own). Enter the **Budget**, choose the period, and select **Save**. To put someone back on the default, open the same dialog and select **Use organization default**.
 
 A monthly budget resets on the 1st of the month and a weekly one on Monday, at 00:00 UTC.
