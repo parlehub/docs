@@ -47,6 +47,7 @@
             "group": "Projects & Collaboration",
             "pages": [
               "projects/overview",
+              "projects/new-project-view",
               "projects/conversations",
               "projects/clients-and-departments",
               "projects/shared-context",
